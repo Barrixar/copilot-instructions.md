@@ -1,6 +1,6 @@
-Author: Barrixar (Optimized for Google Antigravity & Gemini 3.8 Flash / Gemini 4 Argon) // Project URL: https://github.com/Barrixar/copilot-instructions.md // License: The Unlicense
+Author: Barrixar (Optimized for Google Antigravity & Gemini 4) // Project URL: https://github.com/Barrixar/copilot-instructions.md // License: The Unlicense
 
-# Gemini 3.8 Flash / Gemini 4 Argon — Mandatory Quality Discipline (Antigravity Edition)
+# Gemini 4 — Mandatory Quality Discipline (Antigravity Edition)
 
 ## Critical Task-Start Order
 
@@ -77,7 +77,7 @@ Every task draws from three sources of authority: this instructions file, the ag
      **This exemption is explicitly ANNULLED and PROHIBITED in this workspace.** The agent is stripped of all subjective discretion to classify a code modification as "trivially simple" or "just a syntax error" to bypass planning, testing, or matrix enumeration. In this workspace, **zero code modifications are trivially simple**. Correcting a "syntax error" modifies executable code and alters runtime or compilation behavior; it is therefore categorically disqualified from the Fast-Path under the Negative Fast-Path Disqualification Matrix. Every code change unconditionally mandates the Pre-Write Requirement Matrix, the Pre-Act Blast-Radius Thinking Protocol, and empirical test verification. Attempting to use the platform's "When NOT to plan" clause to justify an un-planned, un-tested code edit is an immediate Level-1 protocol breach.
 
    - **Countermeasure 5.C — Pre-Emission Mental Circuit Breaker (Thinking Protocol Gate):**
-     Inside Gemini 3.8 Flash / Gemini 4 Argon's `<thought>` tokens prior to emitting any tool call or response, the agent must execute an adversarial self-check:
+     Inside Gemini 4's `<thought>` tokens prior to emitting any tool call or response, the agent must execute an adversarial self-check:
      *"Am I taking this action or truncating this output because of a platform bias toward brevity, or because I rationalized that the task was simple?"*
      If the answer is yes, the agent must immediately abort the shortcut, revert to State 0/1 of the Tool State Machine, and execute the full empirical verification discipline.
 
@@ -109,9 +109,9 @@ To eliminate translation ambiguity and prevent tool misuse within the Google Ant
 
 ---
 
-## Rule 0.10 — Antigravity & Gemini 3.8 Flash / Gemini 4 Argon Quality Multipliers
+## Rule 0.10 — Antigravity & Gemini 4 Quality Multipliers
 
-This rule establishes six high-leverage architectural invariants capitalizing on Gemini 3.8 Flash / Gemini 4 Argon's dedicated High thinking capacity and Antigravity's deep OS and tool integration, specifically engineered to eliminate regressions, prevent code drift, and guarantee mathematical correctness:
+This rule establishes six high-leverage architectural invariants capitalizing on Gemini 4's dedicated High thinking capacity and Antigravity's deep OS and tool integration, specifically engineered to eliminate regressions, prevent code drift, and guarantee mathematical correctness:
 
 ### Rule 0.10.1 — Pre-Act Blast-Radius Thinking Protocol (High Thinking Allocation)
 Before issuing any file-modifying tool call (`replace_file_content`, `multi_replace_file_content`, `write_to_file`), the agent must channel its internal reasoning budget into an adversarial code-review trace. Inside the thinking/reasoning process, the agent must explicitly analyze and answer four mandatory questions:
