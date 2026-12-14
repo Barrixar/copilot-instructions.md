@@ -1,6 +1,6 @@
 > **Note:** Instructions file compaction incoming in December 2026 (do not worry). It will be paired with a refactor to make the rules even more agnostic to software project types.
 
-# `copilot-instructions.md` & `GEMINI.md` — Empirical Quality Discipline & Procedural Search Policy for Frontier AI Coding Agents
+# `copilot-instructions.md` & `GEMINI.md` — Quality Discipline & Procedural Search Policy for Frontier AI Coding Agents
 
 [![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](https://unlicense.org/)
 
