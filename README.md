@@ -1,6 +1,6 @@
 > **Note:** The December 2026 compaction is complete. The discipline is now a small auto-loaded core plus tiered on-demand packs under `copilot-instructions/rules/`. Every legacy rule ID, addendum, catalogue item, checklist entry, trigger, axiom, and gate remains resolvable; see [`MIGRATION.md`](./MIGRATION.md) and [`copilot-instructions/rules/reference/legacy-map.md`](./copilot-instructions/rules/reference/legacy-map.md).
 
-# `copilot-instructions.md` & `GEMINI.md` - Empirical Quality Discipline & Procedural Search Policy for Frontier AI Coding Agents
+# `copilot-instructions.md` & `GEMINI.md` - Quality Discipline & Procedural Search Policy for Frontier AI Coding Agents
 
 [![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](https://unlicense.org/)
 
