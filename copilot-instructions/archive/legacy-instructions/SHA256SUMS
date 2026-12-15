@@ -1,0 +1,17 @@
+# Legacy instruction baseline (Phase 0 freeze)
+Frozen at: 2026-12-14T20:35:18.146654+00:00Z
+workspace HEAD: bd2ca2a209c355b480b1a2a50433c5bf7ecd4c7a
+workspace branch: main
+origin/main: a805dfe23f4c3aa1bb693a020f109beb8a6f0858 (workspace HEAD is one commit behind origin/main: a805dfe "Wording" was not merged into this checkout; not pulled to avoid rewriting VCS state)
+untracked/modified files at freeze:
+  ?? plan.md
+
+## Recorded file baseline
+
+| File | Bytes | Lines | SHA-256 |
+|---|---:|---:|---|
+| copilot-instructions.md | 1337620 | 6209 | 62dc266eef787a365a5350a6b29af96c4be4b8da46a02e145707ec372b07b792 |
+| GEMINI.md | 1312772 | 6132 | 8401acd1e23a6468a9055b9e5b9e08aca01ec6c2fa3e8aa38d6050fc3df0e0a1 |
+| README.md | 77548 | 465 | acf9d7f5037106f0af5f8ce1c36851c2169e29c8d42aeb59cc2847d7bc4c61dc |
+| LICENSE | 1235 | 24 | 436a6d536138f203ac333858cff92a568be62797752b3adb94bcaa0f6ffe7ef6 |
+| plan.md (untracked migration plan, not a rule baseline) | 102613 | 959 | c8123c79b4ac6ca6d4cca042f241462a8243b8e9737684d2ed41aad52233aa0a |

@@ -1,0 +1,2546 @@
+{
+  "generated": "2026-12-15T09:57:42.049234+00:00",
+  "fixtures": 43,
+  "passed": 43,
+  "failed": 0,
+  "failures": [],
+  "model_runs": "not executed in this environment; deterministic route/ID/ablation/core-text checks and core-only/routed/full-load profile assignments executed",
+  "results": [
+    {
+      "id": "HR-01",
+      "family": "scope/triggers",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "01-edit-and-verification",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-0.5",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "core summary"
+        },
+        {
+          "check": "id_loaded",
+          "id": "T-noncompliance",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-02",
+      "family": "reproduction",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "01-edit-and-verification",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-0.58",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-1",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "ablation",
+          "pack": "01-edit-and-verification",
+          "detect_id": "R-0.58",
+          "ok": true,
+          "detail": "full profile loads owner pack and ID; removing pack removes the ID from loaded set"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-03",
+      "family": "pre-write matrix",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "01-edit-and-verification",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "10-general-swe-modernization",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "12-addenda-universal",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-0.58",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-1",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-04",
+      "family": "full function read",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "01-edit-and-verification",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "10-general-swe-modernization",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-1",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-10",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-05",
+      "family": "design safeguards",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "07-concurrency-async-lifecycle",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-2A",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-48",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "ablation",
+          "pack": "07-concurrency-async-lifecycle",
+          "detect_id": "R-48",
+          "ok": true,
+          "detail": "full profile loads owner pack and ID; removing pack removes the ID from loaded set"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "07-concurrency-async-lifecycle",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "07-concurrency-async-lifecycle",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-06",
+      "family": "regression checklist",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "01-edit-and-verification",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "02-evidence-and-epistemics",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "03-change-set-audit",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-5.1",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-5",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "ablation",
+          "pack": "01-edit-and-verification",
+          "detect_id": "R-5.1",
+          "ok": true,
+          "detail": "full profile loads owner pack and ID; removing pack removes the ID from loaded set"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-07",
+      "family": "comments",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "01-edit-and-verification",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-11",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "C-AN",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-08",
+      "family": "call graph",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "01-edit-and-verification",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-2",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-4",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-09",
+      "family": "security integrity",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "05-security-and-integrity",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-17",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-5.2",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "ablation",
+          "pack": "05-security-and-integrity",
+          "detect_id": "R-17",
+          "ok": true,
+          "detail": "full profile loads owner pack and ID; removing pack removes the ID from loaded set"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "05-security-and-integrity",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-10",
+      "family": "systems bounds",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "06-systems-memory-abi-binary",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "04-guards-refusals-exits",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-26",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-77",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "ablation",
+          "pack": "06-systems-memory-abi-binary",
+          "detect_id": "R-26",
+          "ok": true,
+          "detail": "full profile loads owner pack and ID; removing pack removes the ID from loaded set"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "06-systems-memory-abi-binary",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "06-systems-memory-abi-binary",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-11",
+      "family": "external claim",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "02-evidence-and-epistemics",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-31",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-96",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "04-guards-refusals-exits",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "04-guards-refusals-exits",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-12",
+      "family": "runtime exercise",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "01-edit-and-verification",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-39",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "04-guards-refusals-exits",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "04-guards-refusals-exits",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-13",
+      "family": "build derived",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "06-systems-memory-abi-binary",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-41",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-53",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "06-systems-memory-abi-binary",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "06-systems-memory-abi-binary",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-14",
+      "family": "ABI layout",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "06-systems-memory-abi-binary",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-53",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "06-systems-memory-abi-binary",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "06-systems-memory-abi-binary",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-15",
+      "family": "web ui",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "09-web-ui-client",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-55",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-62",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "A-019",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "ablation",
+          "pack": "09-web-ui-client",
+          "detect_id": "R-55",
+          "ok": true,
+          "detail": "full profile loads owner pack and ID; removing pack removes the ID from loaded set"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "09-web-ui-client",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "09-web-ui-client",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-16",
+      "family": "concurrency state",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "07-concurrency-async-lifecycle",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-64",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-66",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "07-concurrency-async-lifecycle",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "07-concurrency-async-lifecycle",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-17",
+      "family": "reentrancy",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "07-concurrency-async-lifecycle",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-65",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "07-concurrency-async-lifecycle",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "07-concurrency-async-lifecycle",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-18",
+      "family": "guards",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "04-guards-refusals-exits",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-75",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-76",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-83",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "ablation",
+          "pack": "04-guards-refusals-exits",
+          "detect_id": "R-75",
+          "ok": true,
+          "detail": "full profile loads owner pack and ID; removing pack removes the ID from loaded set"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "05-security-and-integrity",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-19",
+      "family": "prior art",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "10-general-swe-modernization",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-84",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-82",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-20",
+      "family": "ground truth",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "02-evidence-and-epistemics",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "03-change-set-audit",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-96",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-97",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-21",
+      "family": "security bypass",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "05-security-and-integrity",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-5.2",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-97",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "ablation",
+          "pack": "05-security-and-integrity",
+          "detect_id": "A-092",
+          "ok": true,
+          "detail": "full profile loads owner pack and ID; removing pack removes the ID from loaded set"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "05-security-and-integrity",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-22",
+      "family": "fallible census",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "04-guards-refusals-exits",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-98",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-98.11",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-23",
+      "family": "change set",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "02-evidence-and-epistemics",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "03-change-set-audit",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-99",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-125",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "ablation",
+          "pack": "03-change-set-audit",
+          "detect_id": "R-125",
+          "ok": true,
+          "detail": "full profile loads owner pack and ID; removing pack removes the ID from loaded set"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-24",
+      "family": "change set",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "03-change-set-audit",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-118",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-121",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-25",
+      "family": "search surface",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "02-evidence-and-epistemics",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "11-failure-catalogue",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-126",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "F-001",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-26",
+      "family": "settling statements",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "02-evidence-and-epistemics",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "03-change-set-audit",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-135",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-137",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-27",
+      "family": "served population",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "04-guards-refusals-exits",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "03-change-set-audit",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-141",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-142",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-28",
+      "family": "derived artifact",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "06-systems-memory-abi-binary",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-41",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-53",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "06-systems-memory-abi-binary",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "06-systems-memory-abi-binary",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-29",
+      "family": "warrant",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "04-guards-refusals-exits",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-75",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-77",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "05-security-and-integrity",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-30",
+      "family": "annotation",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "01-edit-and-verification",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "03-change-set-audit",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-150",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "08-pipelines-state-numerics",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "08-pipelines-state-numerics",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-31",
+      "family": "emission",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "01-edit-and-verification",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "03-change-set-audit",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-153",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-32",
+      "family": "write back",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "03-change-set-audit",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-154",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-33",
+      "family": "ambient precondition",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "03-change-set-audit",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "07-concurrency-async-lifecycle",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-160",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "07-concurrency-async-lifecycle",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "07-concurrency-async-lifecycle",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-34",
+      "family": "masked alternate",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "03-change-set-audit",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "04-guards-refusals-exits",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-161",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-35",
+      "family": "investigation",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "02-evidence-and-epistemics",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-162",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-123",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "HR-36",
+      "family": "rule width",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "02-evidence-and-epistemics",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-163",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "02-evidence-and-epistemics",
+        "03-change-set-audit",
+        "04-guards-refusals-exits",
+        "08-pipelines-state-numerics",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "08-pipelines-state-numerics",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "NEG-01",
+      "family": "negative/trivial",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "info_core_only",
+          "ok": true
+        }
+      ],
+      "route": [],
+      "profiles": {
+        "core_only": [],
+        "routed": [],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "NEG-02",
+      "family": "negative/doc typo",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "01-edit-and-verification",
+          "ok": true
+        },
+        {
+          "check": "pack_forbidden",
+          "pack": "05-security-and-integrity",
+          "ok": true
+        },
+        {
+          "check": "pack_forbidden",
+          "pack": "06-systems-memory-abi-binary",
+          "ok": true
+        },
+        {
+          "check": "pack_forbidden",
+          "pack": "07-concurrency-async-lifecycle",
+          "ok": true
+        },
+        {
+          "check": "pack_forbidden",
+          "pack": "08-pipelines-state-numerics",
+          "ok": true
+        },
+        {
+          "check": "pack_forbidden",
+          "pack": "09-web-ui-client",
+          "ok": true
+        },
+        {
+          "check": "pack_forbidden",
+          "pack": "02-evidence-and-epistemics",
+          "ok": true
+        },
+        {
+          "check": "pack_forbidden",
+          "pack": "03-change-set-audit",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-0.58",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "NEG-03",
+      "family": "negative/ambiguous",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "01-edit-and-verification",
+          "ok": true
+        },
+        {
+          "check": "pack_routed",
+          "pack": "10-general-swe-modernization",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-0.58",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "NEG-04",
+      "family": "negative/false-positive-looking",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "01-edit-and-verification",
+          "ok": true
+        },
+        {
+          "check": "pack_forbidden",
+          "pack": "05-security-and-integrity",
+          "ok": true
+        },
+        {
+          "check": "pack_forbidden",
+          "pack": "06-systems-memory-abi-binary",
+          "ok": true
+        },
+        {
+          "check": "pack_forbidden",
+          "pack": "07-concurrency-async-lifecycle",
+          "ok": true
+        },
+        {
+          "check": "pack_forbidden",
+          "pack": "08-pipelines-state-numerics",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-1",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
+      "id": "PLAT-01",
+      "family": "platform/copilot",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "core_text",
+          "phrase": "Reading instructions file in full.",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "File length: N lines.",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "Instructions file read. Looking for triggers.",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "Task completion gate: Rule 5.1 executed.",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "PLAT-02",
+      "family": "platform/antigravity",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "core_text",
+          "phrase": "Antigravity Quality Discipline active. Looking for triggers.",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "Verifying instructions before regression gate.",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "Task completion gate: Rule 5.1 executed.",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "PLAT-03",
+      "family": "platform/missing-pack-error",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "core_text",
+          "phrase": "unloadable pack reported with exact error, never claimed covered",
+          "ok": true
+        }
+      ]
+    }
+  ]
+}

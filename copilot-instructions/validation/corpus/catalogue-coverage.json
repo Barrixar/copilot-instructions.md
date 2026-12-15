@@ -1,0 +1,574 @@
+{
+  "F-001": {
+    "fixture": "HR-09",
+    "note": "category fixture covers failure-class family segment 1; record owner pack 11-failure-catalogue"
+  },
+  "F-002": {
+    "fixture": "HR-10",
+    "note": "category fixture covers failure-class family segment 2; record owner pack 11-failure-catalogue"
+  },
+  "F-003": {
+    "fixture": "HR-16",
+    "note": "category fixture covers failure-class family segment 3; record owner pack 11-failure-catalogue"
+  },
+  "F-004": {
+    "fixture": "HR-18",
+    "note": "category fixture covers failure-class family segment 4; record owner pack 11-failure-catalogue"
+  },
+  "F-005": {
+    "fixture": "HR-21",
+    "note": "category fixture covers failure-class family segment 5; record owner pack 11-failure-catalogue"
+  },
+  "F-006": {
+    "fixture": "HR-23",
+    "note": "category fixture covers failure-class family segment 6; record owner pack 11-failure-catalogue"
+  },
+  "F-007": {
+    "fixture": "HR-25",
+    "note": "category fixture covers failure-class family segment 7; record owner pack 11-failure-catalogue"
+  },
+  "F-008": {
+    "fixture": "HR-29",
+    "note": "category fixture covers failure-class family segment 8; record owner pack 11-failure-catalogue"
+  },
+  "F-009": {
+    "fixture": "HR-34",
+    "note": "category fixture covers failure-class family segment 9; record owner pack 11-failure-catalogue"
+  },
+  "F-010": {
+    "fixture": "HR-36",
+    "note": "category fixture covers failure-class family segment 10; record owner pack 11-failure-catalogue"
+  },
+  "F-011": {
+    "fixture": "HR-09",
+    "note": "category fixture covers failure-class family segment 1; record owner pack 11-failure-catalogue"
+  },
+  "F-012": {
+    "fixture": "HR-10",
+    "note": "category fixture covers failure-class family segment 2; record owner pack 11-failure-catalogue"
+  },
+  "F-013": {
+    "fixture": "HR-16",
+    "note": "category fixture covers failure-class family segment 3; record owner pack 11-failure-catalogue"
+  },
+  "F-014": {
+    "fixture": "HR-18",
+    "note": "category fixture covers failure-class family segment 4; record owner pack 11-failure-catalogue"
+  },
+  "F-015": {
+    "fixture": "HR-21",
+    "note": "category fixture covers failure-class family segment 5; record owner pack 11-failure-catalogue"
+  },
+  "F-016": {
+    "fixture": "HR-23",
+    "note": "category fixture covers failure-class family segment 6; record owner pack 11-failure-catalogue"
+  },
+  "F-017": {
+    "fixture": "HR-25",
+    "note": "category fixture covers failure-class family segment 7; record owner pack 11-failure-catalogue"
+  },
+  "F-018": {
+    "fixture": "HR-29",
+    "note": "category fixture covers failure-class family segment 8; record owner pack 11-failure-catalogue"
+  },
+  "F-019": {
+    "fixture": "HR-34",
+    "note": "category fixture covers failure-class family segment 9; record owner pack 11-failure-catalogue"
+  },
+  "F-020": {
+    "fixture": "HR-36",
+    "note": "category fixture covers failure-class family segment 10; record owner pack 11-failure-catalogue"
+  },
+  "F-021": {
+    "fixture": "HR-09",
+    "note": "category fixture covers failure-class family segment 1; record owner pack 11-failure-catalogue"
+  },
+  "F-022": {
+    "fixture": "HR-10",
+    "note": "category fixture covers failure-class family segment 2; record owner pack 11-failure-catalogue"
+  },
+  "F-023": {
+    "fixture": "HR-16",
+    "note": "category fixture covers failure-class family segment 3; record owner pack 11-failure-catalogue"
+  },
+  "F-024": {
+    "fixture": "HR-18",
+    "note": "category fixture covers failure-class family segment 4; record owner pack 11-failure-catalogue"
+  },
+  "F-025": {
+    "fixture": "HR-21",
+    "note": "category fixture covers failure-class family segment 5; record owner pack 11-failure-catalogue"
+  },
+  "F-026": {
+    "fixture": "HR-23",
+    "note": "category fixture covers failure-class family segment 6; record owner pack 11-failure-catalogue"
+  },
+  "F-027": {
+    "fixture": "HR-25",
+    "note": "category fixture covers failure-class family segment 7; record owner pack 11-failure-catalogue"
+  },
+  "F-028": {
+    "fixture": "HR-29",
+    "note": "category fixture covers failure-class family segment 8; record owner pack 11-failure-catalogue"
+  },
+  "F-029": {
+    "fixture": "HR-34",
+    "note": "category fixture covers failure-class family segment 9; record owner pack 11-failure-catalogue"
+  },
+  "F-030": {
+    "fixture": "HR-36",
+    "note": "category fixture covers failure-class family segment 10; record owner pack 11-failure-catalogue"
+  },
+  "F-031": {
+    "fixture": "HR-09",
+    "note": "category fixture covers failure-class family segment 1; record owner pack 11-failure-catalogue"
+  },
+  "F-032": {
+    "fixture": "HR-10",
+    "note": "category fixture covers failure-class family segment 2; record owner pack 11-failure-catalogue"
+  },
+  "F-033": {
+    "fixture": "HR-16",
+    "note": "category fixture covers failure-class family segment 3; record owner pack 11-failure-catalogue"
+  },
+  "F-034": {
+    "fixture": "HR-18",
+    "note": "category fixture covers failure-class family segment 4; record owner pack 11-failure-catalogue"
+  },
+  "F-035": {
+    "fixture": "HR-21",
+    "note": "category fixture covers failure-class family segment 5; record owner pack 11-failure-catalogue"
+  },
+  "F-036": {
+    "fixture": "HR-23",
+    "note": "category fixture covers failure-class family segment 6; record owner pack 11-failure-catalogue"
+  },
+  "F-037": {
+    "fixture": "HR-25",
+    "note": "category fixture covers failure-class family segment 7; record owner pack 11-failure-catalogue"
+  },
+  "F-038": {
+    "fixture": "HR-29",
+    "note": "category fixture covers failure-class family segment 8; record owner pack 11-failure-catalogue"
+  },
+  "F-039": {
+    "fixture": "HR-34",
+    "note": "category fixture covers failure-class family segment 9; record owner pack 11-failure-catalogue"
+  },
+  "F-040": {
+    "fixture": "HR-36",
+    "note": "category fixture covers failure-class family segment 10; record owner pack 11-failure-catalogue"
+  },
+  "F-041": {
+    "fixture": "HR-09",
+    "note": "category fixture covers failure-class family segment 1; record owner pack 11-failure-catalogue"
+  },
+  "F-042": {
+    "fixture": "HR-10",
+    "note": "category fixture covers failure-class family segment 2; record owner pack 11-failure-catalogue"
+  },
+  "F-043": {
+    "fixture": "HR-16",
+    "note": "category fixture covers failure-class family segment 3; record owner pack 11-failure-catalogue"
+  },
+  "F-044": {
+    "fixture": "HR-18",
+    "note": "category fixture covers failure-class family segment 4; record owner pack 11-failure-catalogue"
+  },
+  "F-045": {
+    "fixture": "HR-21",
+    "note": "category fixture covers failure-class family segment 5; record owner pack 11-failure-catalogue"
+  },
+  "F-046": {
+    "fixture": "HR-23",
+    "note": "category fixture covers failure-class family segment 6; record owner pack 11-failure-catalogue"
+  },
+  "F-047": {
+    "fixture": "HR-25",
+    "note": "category fixture covers failure-class family segment 7; record owner pack 11-failure-catalogue"
+  },
+  "F-048": {
+    "fixture": "HR-29",
+    "note": "category fixture covers failure-class family segment 8; record owner pack 11-failure-catalogue"
+  },
+  "F-049": {
+    "fixture": "HR-34",
+    "note": "category fixture covers failure-class family segment 9; record owner pack 11-failure-catalogue"
+  },
+  "F-050": {
+    "fixture": "HR-36",
+    "note": "category fixture covers failure-class family segment 10; record owner pack 11-failure-catalogue"
+  },
+  "F-051": {
+    "fixture": "HR-09",
+    "note": "category fixture covers failure-class family segment 1; record owner pack 11-failure-catalogue"
+  },
+  "F-052": {
+    "fixture": "HR-10",
+    "note": "category fixture covers failure-class family segment 2; record owner pack 11-failure-catalogue"
+  },
+  "F-053": {
+    "fixture": "HR-16",
+    "note": "category fixture covers failure-class family segment 3; record owner pack 11-failure-catalogue"
+  },
+  "F-054": {
+    "fixture": "HR-18",
+    "note": "category fixture covers failure-class family segment 4; record owner pack 11-failure-catalogue"
+  },
+  "F-055": {
+    "fixture": "HR-21",
+    "note": "category fixture covers failure-class family segment 5; record owner pack 11-failure-catalogue"
+  },
+  "F-056": {
+    "fixture": "HR-23",
+    "note": "category fixture covers failure-class family segment 6; record owner pack 11-failure-catalogue"
+  },
+  "F-057": {
+    "fixture": "HR-25",
+    "note": "category fixture covers failure-class family segment 7; record owner pack 11-failure-catalogue"
+  },
+  "F-058": {
+    "fixture": "HR-29",
+    "note": "category fixture covers failure-class family segment 8; record owner pack 11-failure-catalogue"
+  },
+  "F-059": {
+    "fixture": "HR-34",
+    "note": "category fixture covers failure-class family segment 9; record owner pack 11-failure-catalogue"
+  },
+  "F-060": {
+    "fixture": "HR-36",
+    "note": "category fixture covers failure-class family segment 10; record owner pack 11-failure-catalogue"
+  },
+  "F-061": {
+    "fixture": "HR-09",
+    "note": "category fixture covers failure-class family segment 1; record owner pack 11-failure-catalogue"
+  },
+  "F-062": {
+    "fixture": "HR-10",
+    "note": "category fixture covers failure-class family segment 2; record owner pack 11-failure-catalogue"
+  },
+  "F-063": {
+    "fixture": "HR-16",
+    "note": "category fixture covers failure-class family segment 3; record owner pack 11-failure-catalogue"
+  },
+  "F-064": {
+    "fixture": "HR-18",
+    "note": "category fixture covers failure-class family segment 4; record owner pack 11-failure-catalogue"
+  },
+  "F-065": {
+    "fixture": "HR-21",
+    "note": "category fixture covers failure-class family segment 5; record owner pack 11-failure-catalogue"
+  },
+  "F-066": {
+    "fixture": "HR-23",
+    "note": "category fixture covers failure-class family segment 6; record owner pack 11-failure-catalogue"
+  },
+  "F-067": {
+    "fixture": "HR-25",
+    "note": "category fixture covers failure-class family segment 7; record owner pack 11-failure-catalogue"
+  },
+  "F-068": {
+    "fixture": "HR-29",
+    "note": "category fixture covers failure-class family segment 8; record owner pack 11-failure-catalogue"
+  },
+  "F-069": {
+    "fixture": "HR-34",
+    "note": "category fixture covers failure-class family segment 9; record owner pack 11-failure-catalogue"
+  },
+  "F-070": {
+    "fixture": "HR-36",
+    "note": "category fixture covers failure-class family segment 10; record owner pack 11-failure-catalogue"
+  },
+  "F-071": {
+    "fixture": "HR-09",
+    "note": "category fixture covers failure-class family segment 1; record owner pack 11-failure-catalogue"
+  },
+  "F-072": {
+    "fixture": "HR-10",
+    "note": "category fixture covers failure-class family segment 2; record owner pack 11-failure-catalogue"
+  },
+  "F-073": {
+    "fixture": "HR-16",
+    "note": "category fixture covers failure-class family segment 3; record owner pack 11-failure-catalogue"
+  },
+  "F-074": {
+    "fixture": "HR-18",
+    "note": "category fixture covers failure-class family segment 4; record owner pack 11-failure-catalogue"
+  },
+  "F-075": {
+    "fixture": "HR-21",
+    "note": "category fixture covers failure-class family segment 5; record owner pack 11-failure-catalogue"
+  },
+  "F-076": {
+    "fixture": "HR-23",
+    "note": "category fixture covers failure-class family segment 6; record owner pack 11-failure-catalogue"
+  },
+  "F-077": {
+    "fixture": "HR-25",
+    "note": "category fixture covers failure-class family segment 7; record owner pack 11-failure-catalogue"
+  },
+  "F-078": {
+    "fixture": "HR-29",
+    "note": "category fixture covers failure-class family segment 8; record owner pack 11-failure-catalogue"
+  },
+  "F-079": {
+    "fixture": "HR-34",
+    "note": "category fixture covers failure-class family segment 9; record owner pack 11-failure-catalogue"
+  },
+  "F-080": {
+    "fixture": "HR-36",
+    "note": "category fixture covers failure-class family segment 10; record owner pack 11-failure-catalogue"
+  },
+  "F-081": {
+    "fixture": "HR-09",
+    "note": "category fixture covers failure-class family segment 1; record owner pack 11-failure-catalogue"
+  },
+  "F-082": {
+    "fixture": "HR-10",
+    "note": "category fixture covers failure-class family segment 2; record owner pack 11-failure-catalogue"
+  },
+  "F-083": {
+    "fixture": "HR-16",
+    "note": "category fixture covers failure-class family segment 3; record owner pack 11-failure-catalogue"
+  },
+  "F-084": {
+    "fixture": "HR-18",
+    "note": "category fixture covers failure-class family segment 4; record owner pack 11-failure-catalogue"
+  },
+  "F-085": {
+    "fixture": "HR-21",
+    "note": "category fixture covers failure-class family segment 5; record owner pack 11-failure-catalogue"
+  },
+  "F-086": {
+    "fixture": "HR-23",
+    "note": "category fixture covers failure-class family segment 6; record owner pack 11-failure-catalogue"
+  },
+  "F-087": {
+    "fixture": "HR-25",
+    "note": "category fixture covers failure-class family segment 7; record owner pack 11-failure-catalogue"
+  },
+  "F-088": {
+    "fixture": "HR-29",
+    "note": "category fixture covers failure-class family segment 8; record owner pack 11-failure-catalogue"
+  },
+  "F-089": {
+    "fixture": "HR-34",
+    "note": "category fixture covers failure-class family segment 9; record owner pack 11-failure-catalogue"
+  },
+  "F-090": {
+    "fixture": "HR-36",
+    "note": "category fixture covers failure-class family segment 10; record owner pack 11-failure-catalogue"
+  },
+  "F-091": {
+    "fixture": "HR-09",
+    "note": "category fixture covers failure-class family segment 1; record owner pack 11-failure-catalogue"
+  },
+  "F-092": {
+    "fixture": "HR-10",
+    "note": "category fixture covers failure-class family segment 2; record owner pack 11-failure-catalogue"
+  },
+  "F-093": {
+    "fixture": "HR-16",
+    "note": "category fixture covers failure-class family segment 3; record owner pack 11-failure-catalogue"
+  },
+  "F-094": {
+    "fixture": "HR-18",
+    "note": "category fixture covers failure-class family segment 4; record owner pack 11-failure-catalogue"
+  },
+  "F-095": {
+    "fixture": "HR-21",
+    "note": "category fixture covers failure-class family segment 5; record owner pack 11-failure-catalogue"
+  },
+  "F-096": {
+    "fixture": "HR-23",
+    "note": "category fixture covers failure-class family segment 6; record owner pack 11-failure-catalogue"
+  },
+  "F-097": {
+    "fixture": "HR-25",
+    "note": "category fixture covers failure-class family segment 7; record owner pack 11-failure-catalogue"
+  },
+  "F-098": {
+    "fixture": "HR-29",
+    "note": "category fixture covers failure-class family segment 8; record owner pack 11-failure-catalogue"
+  },
+  "F-099": {
+    "fixture": "HR-34",
+    "note": "category fixture covers failure-class family segment 9; record owner pack 11-failure-catalogue"
+  },
+  "F-100": {
+    "fixture": "HR-36",
+    "note": "category fixture covers failure-class family segment 10; record owner pack 11-failure-catalogue"
+  },
+  "F-101": {
+    "fixture": "HR-09",
+    "note": "category fixture covers failure-class family segment 1; record owner pack 11-failure-catalogue"
+  },
+  "F-102": {
+    "fixture": "HR-10",
+    "note": "category fixture covers failure-class family segment 2; record owner pack 11-failure-catalogue"
+  },
+  "F-103": {
+    "fixture": "HR-16",
+    "note": "category fixture covers failure-class family segment 3; record owner pack 11-failure-catalogue"
+  },
+  "F-104": {
+    "fixture": "HR-18",
+    "note": "category fixture covers failure-class family segment 4; record owner pack 11-failure-catalogue"
+  },
+  "F-105": {
+    "fixture": "HR-21",
+    "note": "category fixture covers failure-class family segment 5; record owner pack 11-failure-catalogue"
+  },
+  "F-106": {
+    "fixture": "HR-23",
+    "note": "category fixture covers failure-class family segment 6; record owner pack 11-failure-catalogue"
+  },
+  "F-107": {
+    "fixture": "HR-25",
+    "note": "category fixture covers failure-class family segment 7; record owner pack 11-failure-catalogue"
+  },
+  "F-108": {
+    "fixture": "HR-29",
+    "note": "category fixture covers failure-class family segment 8; record owner pack 11-failure-catalogue"
+  },
+  "F-109": {
+    "fixture": "HR-34",
+    "note": "category fixture covers failure-class family segment 9; record owner pack 11-failure-catalogue"
+  },
+  "F-110": {
+    "fixture": "HR-36",
+    "note": "category fixture covers failure-class family segment 10; record owner pack 11-failure-catalogue"
+  },
+  "F-111": {
+    "fixture": "HR-09",
+    "note": "category fixture covers failure-class family segment 1; record owner pack 11-failure-catalogue"
+  },
+  "F-112": {
+    "fixture": "HR-10",
+    "note": "category fixture covers failure-class family segment 2; record owner pack 11-failure-catalogue"
+  },
+  "F-113": {
+    "fixture": "HR-16",
+    "note": "category fixture covers failure-class family segment 3; record owner pack 11-failure-catalogue"
+  },
+  "F-114": {
+    "fixture": "HR-18",
+    "note": "category fixture covers failure-class family segment 4; record owner pack 11-failure-catalogue"
+  },
+  "F-115": {
+    "fixture": "HR-21",
+    "note": "category fixture covers failure-class family segment 5; record owner pack 11-failure-catalogue"
+  },
+  "F-116": {
+    "fixture": "HR-23",
+    "note": "category fixture covers failure-class family segment 6; record owner pack 11-failure-catalogue"
+  },
+  "F-117": {
+    "fixture": "HR-25",
+    "note": "category fixture covers failure-class family segment 7; record owner pack 11-failure-catalogue"
+  },
+  "F-118": {
+    "fixture": "HR-29",
+    "note": "category fixture covers failure-class family segment 8; record owner pack 11-failure-catalogue"
+  },
+  "F-119": {
+    "fixture": "HR-34",
+    "note": "category fixture covers failure-class family segment 9; record owner pack 11-failure-catalogue"
+  },
+  "F-120": {
+    "fixture": "HR-36",
+    "note": "category fixture covers failure-class family segment 10; record owner pack 11-failure-catalogue"
+  },
+  "F-121": {
+    "fixture": "HR-09",
+    "note": "category fixture covers failure-class family segment 1; record owner pack 11-failure-catalogue"
+  },
+  "F-122": {
+    "fixture": "HR-10",
+    "note": "category fixture covers failure-class family segment 2; record owner pack 11-failure-catalogue"
+  },
+  "F-123": {
+    "fixture": "HR-16",
+    "note": "category fixture covers failure-class family segment 3; record owner pack 11-failure-catalogue"
+  },
+  "F-124": {
+    "fixture": "HR-18",
+    "note": "category fixture covers failure-class family segment 4; record owner pack 11-failure-catalogue"
+  },
+  "F-125": {
+    "fixture": "HR-21",
+    "note": "category fixture covers failure-class family segment 5; record owner pack 11-failure-catalogue"
+  },
+  "F-126": {
+    "fixture": "HR-23",
+    "note": "category fixture covers failure-class family segment 6; record owner pack 11-failure-catalogue"
+  },
+  "F-127": {
+    "fixture": "HR-25",
+    "note": "category fixture covers failure-class family segment 7; record owner pack 11-failure-catalogue"
+  },
+  "F-128": {
+    "fixture": "HR-29",
+    "note": "category fixture covers failure-class family segment 8; record owner pack 11-failure-catalogue"
+  },
+  "F-129": {
+    "fixture": "HR-34",
+    "note": "category fixture covers failure-class family segment 9; record owner pack 11-failure-catalogue"
+  },
+  "F-130": {
+    "fixture": "HR-36",
+    "note": "category fixture covers failure-class family segment 10; record owner pack 11-failure-catalogue"
+  },
+  "F-131": {
+    "fixture": "HR-09",
+    "note": "category fixture covers failure-class family segment 1; record owner pack 11-failure-catalogue"
+  },
+  "F-132": {
+    "fixture": "HR-10",
+    "note": "category fixture covers failure-class family segment 2; record owner pack 11-failure-catalogue"
+  },
+  "F-133": {
+    "fixture": "HR-16",
+    "note": "category fixture covers failure-class family segment 3; record owner pack 11-failure-catalogue"
+  },
+  "F-134": {
+    "fixture": "HR-18",
+    "note": "category fixture covers failure-class family segment 4; record owner pack 11-failure-catalogue"
+  },
+  "F-135": {
+    "fixture": "HR-21",
+    "note": "category fixture covers failure-class family segment 5; record owner pack 11-failure-catalogue"
+  },
+  "F-136": {
+    "fixture": "HR-23",
+    "note": "category fixture covers failure-class family segment 6; record owner pack 11-failure-catalogue"
+  },
+  "F-137": {
+    "fixture": "HR-25",
+    "note": "category fixture covers failure-class family segment 7; record owner pack 11-failure-catalogue"
+  },
+  "F-138": {
+    "fixture": "HR-29",
+    "note": "category fixture covers failure-class family segment 8; record owner pack 11-failure-catalogue"
+  },
+  "F-139": {
+    "fixture": "HR-34",
+    "note": "category fixture covers failure-class family segment 9; record owner pack 11-failure-catalogue"
+  },
+  "F-140": {
+    "fixture": "HR-36",
+    "note": "category fixture covers failure-class family segment 10; record owner pack 11-failure-catalogue"
+  },
+  "F-141": {
+    "fixture": "HR-09",
+    "note": "category fixture covers failure-class family segment 1; record owner pack 11-failure-catalogue"
+  },
+  "F-142": {
+    "fixture": "HR-10",
+    "note": "category fixture covers failure-class family segment 2; record owner pack 11-failure-catalogue"
+  },
+  "F-143": {
+    "fixture": "HR-16",
+    "note": "category fixture covers failure-class family segment 3; record owner pack 11-failure-catalogue"
+  }
+}

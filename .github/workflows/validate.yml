@@ -1,0 +1,32 @@
+name: Validate Rule Corpus
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regenerate metadata and targets (drift check)
+        run: |
+          python copilot-instructions/tools/sync_rules_meta.py
+          python copilot-instructions/tools/build_instruction_bundles.py
+          git diff --exit-code -- copilot-instructions/rules/manifest.json copilot-instructions/rules/INDEX.md .github/copilot-instructions.md copilot-instructions/copilot-instructions.md copilot-instructions/GEMINI.md GEMINI.md copilot-instructions/dist/
+      - name: Measure context budgets
+        run: python copilot-instructions/tools/measure_context.py
+      - name: Router self-test
+        run: python copilot-instructions/tools/load_rules.py --check
+      - name: Validate corpus, archive, legacy map, bundles
+        run: python copilot-instructions/tools/validate_rules.py
+      - name: Known-bad validator fixtures
+        run: python copilot-instructions/tools/test_validator.py
+      - name: Behavioral regression corpus
+        run: python copilot-instructions/validation/corpus/run_corpus.py
+      - name: README figures check
+        run: python copilot-instructions/tools/sync_readme_figures.py --check

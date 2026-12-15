@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "phrases": [
+    {
+      "id": "P-copilot-read",
+      "platform": "vscode-copilot",
+      "exact": "Reading instructions file in full.",
+      "context": "before the mandatory full core read on every task"
+    },
+    {
+      "id": "P-copilot-filelength",
+      "platform": "vscode-copilot",
+      "exact": "File length: N lines.",
+      "pattern": "File length: (?:N|[0-9]+) lines\\.",
+      "context": "immediately after the full core read; reports the actual line count"
+    },
+    {
+      "id": "P-copilot-heartbeat",
+      "platform": "vscode-copilot",
+      "exact": "Instructions file read. Looking for triggers.",
+      "context": "first line of the Dynamic Task-State Envelope; also the Step zero heartbeat"
+    },
+    {
+      "id": "P-copilot-envelope-grounding",
+      "platform": "vscode-copilot",
+      "pattern": "\\[Grounding State: .+\\]",
+      "context": "Dynamic Task-State Envelope state line"
+    },
+    {
+      "id": "P-copilot-envelope-task",
+      "platform": "vscode-copilot",
+      "pattern": "\\[Task Type: .+\\]",
+      "context": "Dynamic Task-State Envelope state line"
+    },
+    {
+      "id": "P-copilot-envelope-cluster",
+      "platform": "vscode-copilot",
+      "pattern": "\\[Active Domain Cluster: .+\\]",
+      "context": "Dynamic Task-State Envelope state line"
+    },
+    {
+      "id": "P-copilot-envelope-preemption",
+      "platform": "vscode-copilot",
+      "exact": "[Platform Preemption: Evidence > Brevity | Zero-Triviality Invariant Active]",
+      "context": "Dynamic Task-State Envelope state line"
+    },
+    {
+      "id": "P-antigravity-heartbeat",
+      "platform": "antigravity-gemini",
+      "exact": "Antigravity Quality Discipline active. Looking for triggers.",
+      "context": "first line of the Dynamic Empirical Heartbeat Envelope"
+    },
+    {
+      "id": "P-antigravity-state0",
+      "platform": "antigravity-gemini",
+      "exact": "State 0 pending",
+      "context": "Grounding State value only while grounding and ingestion are in flight"
+    },
+    {
+      "id": "P-midtask",
+      "platform": "antigravity-gemini",
+      "exact": "Verifying instructions before regression gate.",
+      "context": "mid-task verification heartbeat before Rule 5.2 and Rule 5.1 on file-editing tasks"
+    },
+    {
+      "id": "P-completion",
+      "platform": "both",
+      "exact": "Task completion gate: Rule 5.1 executed.",
+      "context": "final completion attestation only after the Rule 5.1 report and artefact-set reconciliation"
+    }
+  ]
+}
