@@ -171,6 +171,36 @@ def case_stale_readme(tmp):
     assert r.returncode != 0, r.stdout + r.stderr
     return "stale README figures fail"
 
+def case_readme_figures_ignore_crlf_checkout(tmp):
+    ws = make_fixture(tmp)
+    sync = str(ws / PACKAGE / "tools/sync_readme_figures.py")
+    artifacts = [
+        ws / "README.md",
+        ws / PACKAGE / "copilot-instructions.md",
+        ws / PACKAGE / "GEMINI.md",
+        *sorted((ws / PACKAGE / "rules/packs").glob("*.md")),
+        ws / PACKAGE / "dist/copilot-instructions.full.md",
+        ws / PACKAGE / "dist/GEMINI.full.md",
+    ]
+    for p in artifacts:
+        p.write_bytes(p.read_bytes().replace(b"\r\n", b"\n"))
+    r = subprocess.run([sys.executable, sync], cwd=ws, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    assert r.returncode == 0, r.stdout + r.stderr
+    for p in artifacts:
+        p.write_bytes(p.read_bytes().replace(b"\n", b"\r\n"))
+    r = subprocess.run([sys.executable, sync, "--check"], cwd=ws, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    assert r.returncode == 0, r.stdout + r.stderr
+    return "README figures ignore CRLF checkout line endings"
+
+def case_readme_stale_figure_fails(tmp):
+    ws = make_fixture(tmp)
+    p = ws / PACKAGE / "rules/packs/10-general-swe-modernization.md"
+    p.write_bytes(p.read_bytes() + b"\n")
+    r = subprocess.run([sys.executable, str(ws / PACKAGE / "tools/sync_readme_figures.py"), "--check"], cwd=ws,
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    assert r.returncode != 0 and "RULE_STATS block is stale" in r.stdout, r.stdout + r.stderr
+    return "stale RULE_STATS figures fail"
+
 def case_dead_alias(tmp):
     ws = make_fixture(tmp)
     def fn(d):
@@ -632,7 +662,8 @@ def case_generators_reproduce_committed_outputs(tmp):
 
 CASES = [case_clean, case_missing_id, case_duplicate_owner, case_broken_ref, case_unknown_shorthand,
          case_missing_phrase, case_over_budget_core, case_over_budget_pack, case_install_excludes_project_docs,
-         case_schema_invalid, case_target_drift, case_bundle_hash, case_stale_readme, case_dead_alias,
+         case_schema_invalid, case_target_drift, case_bundle_hash, case_stale_readme,
+         case_readme_figures_ignore_crlf_checkout, case_readme_stale_figure_fails, case_dead_alias,
          case_duplicate_alias, case_broken_link, case_over_budget_profile, case_index_drift,
          case_broken_anchor, case_missing_gemini_map, case_post_baseline_record_missing,
          case_post_baseline_record_unknown, case_post_baseline_record_wrong_destination,
