@@ -5,8 +5,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from rules_common import ROOT, REPO_ROOT, PACK_ORDER, RULESET_VERSION, pack_path, load_manifest, public_path
 
-COPILOT_HEADER = "Author: Barrixar // Project URL: https://github.com/Barrixar/copilot-instructions.md // License: The Unlicense\n\n# Copilot Agent — Mandatory Quality Discipline (Tiered Edition)\n\n"
-GEMINI_HEADER = "Author: Barrixar (Optimized for Google Antigravity & Gemini 4) // Project URL: https://github.com/Barrixar/copilot-instructions.md // License: The Unlicense\n\n# Gemini 4 — Mandatory Quality Discipline (Antigravity Edition, Tiered)\n\n"
+COPILOT_HEADER = "Author: Barrixar // Project URL: https://github.com/Barrixar/copilot-instructions.md // License: The Unlicense\n\n# Copilot Agent - Mandatory Quality Discipline (Tiered Edition)\n\n"
+GEMINI_HEADER = "Author: Barrixar (Optimized for Google Antigravity & Gemini 4) // Project URL: https://github.com/Barrixar/copilot-instructions.md // License: The Unlicense\n\n# Gemini 4 - Mandatory Quality Discipline (Antigravity Edition, Tiered)\n\n"
 
 def read_core(rel):
     p = ROOT / "rules" / rel

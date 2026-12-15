@@ -2541,7 +2541,6 @@ Purpose: pipeline, state-machine, numeric/geometry, component-flow invariants. T
 **RED FLAG:** dt = 0.0 handler call -> f(0) == 0 freezes state.
 **REFS:** R-44; R-45; A-010
 
-
 ### Rule 44 / R-44 [P0] - Closed-loop pipeline
 **TRIGGER:** External stimulus -> buffer/transform engine -> output.
 **MUST:**

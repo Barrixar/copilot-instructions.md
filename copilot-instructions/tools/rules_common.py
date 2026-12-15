@@ -41,8 +41,8 @@ PROJECT_ROOT_DOC_SIGNATURES = {
     "README.md": "# `copilot-instructions.md` & `GEMINI.md`",
     "MAINTAINING.md": "This is the repository-level maintenance guide for changing the instruction corpus,",
     "DEPLOYMENT.md": "The project keeps all runtime support assets inside one package folder: `copilot-instructions/`.",
-    "MIGRATION.md": "Migration Notes — Tiered Rule Corpus",
-    "CHANGELOG.md": "## 2026.12.1 — Tiered rule corpus compaction",
+    "MIGRATION.md": "Migration Notes - Tiered Rule Corpus",
+    "CHANGELOG.md": "## 2026.12.1 - Tiered rule corpus compaction",
     "LICENSE": "This is free and unencumbered software released into the public domain.",
 }
 SOURCE_CHECKOUT_DOC_NAMES = ("README.md", "MAINTAINING.md", "DEPLOYMENT.md", "MIGRATION.md", "CHANGELOG.md")
@@ -190,7 +190,7 @@ def estimate_tokens(text: str) -> int:
     """Documented conservative estimator when no target tokenizer is installed: ceil(utf8_bytes / 4)."""
     return math.ceil(len(text.encode("utf-8")) / 4)
 
-RECORD_HEADING_RE = re.compile(r"^### (.+?) / ((?:R|A|F|C|T|AX|G)-[A-Za-z0-9.-]+) \[(P[0-2])\](?: — (.*))?$")
+RECORD_HEADING_RE = re.compile(r"^### (.+?) / ((?:R|A|F|C|T|AX|G)-[A-Za-z0-9.-]+) \[(P[0-2])\](?: - (.*))?$")
 F_ITEM_RE = re.compile(r"^- (F-\d{3}): (.*)$")
 
 def sha256_text(text: str) -> str:

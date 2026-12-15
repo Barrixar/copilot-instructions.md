@@ -22,19 +22,19 @@ Every rule (`Rules 1-163` plus `Rule 0.6`, `Rule 0.7`, `Rule 0.8`, `Rule 0.9`, `
 1. [Why This Project Exists: For Individual Developers, Open-Source Maintainers & Against "AI Eating Itself"](#1-why-this-project-exists-for-individual-developers-open-source-maintainers--against-ai-eating-itself)
    - [Stopping "AI Eating Itself"](#stopping-ai-eating-itself)
    - [Solving the Open-Source "AI Slop PR" Crisis: Repository-Level Quality Control for Maintainers](#solving-the-open-source-ai-slop-pr-crisis-repository-level-quality-control-for-maintainers)
-2. [The Big Picture: Why Frontier Models Miss Hard Bugs-And Why This File Unlocks Capabilities Already in Their Weights](#2-the-big-picture-why-frontier-models-miss-hard-bugsand-why-this-file-unlocks-capabilities-already-in-their-weights)
+2. [The Big Picture: Why Frontier Models Miss Hard Bugs-And Why This File Unlocks Capabilities Already in Their Weights](#2-the-big-picture-why-frontier-models-miss-hard-bugs-and-why-this-file-unlocks-capabilities-already-in-their-weights)
 3. [Clean-Room Case Studies: How Procedural Generators Catch Bugs That Defeat Frontier Instincts](#3-clean-room-case-studies-how-procedural-generators-catch-bugs-that-defeat-frontier-instincts)
-   - [Case Study 1: The Multi-Edit Storage Compaction Visibility-Filter Bug (`CompactionCoordinator.cpp:412`, `Rules 118-125`)](#case-study-1-the-multi-edit-storage-compaction-visibility-filter-bug-compactioncoordinatorcpp412-rules-118125)
+   - [Case Study 1: The Multi-Edit Storage Compaction Visibility-Filter Bug (`CompactionCoordinator.cpp:412`, `Rules 118-125`)](#case-study-1-the-multi-edit-storage-compaction-visibility-filter-bug-compactioncoordinatorcpp412-rules-118-125)
    - [Case Study 2: The "Free-Rejection / Uncharged-Bypass" Rate-Limiter Vulnerability (`Rule 97`)](#case-study-2-the-free-rejection--uncharged-bypass-rate-limiter-vulnerability-rule-97)
-   - [Case Study 3: Guard-Induced Early Exits Exposing Unchosen Member State (`Rules 98.9-98.11` & `Rule 29` Item `96`)](#case-study-3-guard-induced-early-exits-exposing-unchosen-member-state-rules-9899811--rule-29-item-96)
-   - [Case Study 4: Source-Code Ground Truth vs. Documentation Overclaims (`Rule 96` & Tier 1-3 Epistemic Hierarchy)](#case-study-4-source-code-ground-truth-vs-documentation-overclaims-rule-96--tier-13-epistemic-hierarchy)
-   - [Case Study 5: Partial-Update Remainder Staleness, Paired-Signal Balance & Pre-Judgment Entity Reconstruction (`Rules 99-109` & `115-117`)](#case-study-5-partial-update-remainder-staleness-paired-signal-balance--pre-judgment-entity-reconstruction-rules-99109--115117)
+   - [Case Study 3: Guard-Induced Early Exits Exposing Unchosen Member State (`Rules 98.9-98.11` & `Rule 29` Item `96`)](#case-study-3-guard-induced-early-exits-exposing-unchosen-member-state-rules-989-9811--rule-29-item-96)
+   - [Case Study 4: Source-Code Ground Truth vs. Documentation Overclaims (`Rule 96` & Tier 1-3 Epistemic Hierarchy)](#case-study-4-source-code-ground-truth-vs-documentation-overclaims-rule-96--tier-1-3-epistemic-hierarchy)
+   - [Case Study 5: Partial-Update Remainder Staleness, Paired-Signal Balance & Pre-Judgment Entity Reconstruction (`Rules 99-109` & `115-117`)](#case-study-5-partial-update-remainder-staleness-paired-signal-balance--pre-judgment-entity-reconstruction-rules-99-109--115-117)
 4. [How AI Labs & RL / Post-Training Engineers Can Leverage & Internalize This Repository](#4-how-ai-labs--rl--post-training-engineers-can-leverage--internalize-this-repository)
    - [Why Passive GitHub Discovery & Naive Scrapers Miss This Repository](#why-passive-github-discovery--naive-scrapers-miss-this-repository)
    - [How End-User Developers & Open-Source Maintainers Can Actively Stimulate AI Lab Discovery](#how-end-user-developers--open-source-maintainers-can-actively-stimulate-ai-lab-discovery)
-   - [The Post-Training & RL Engineering Playbook: Moving `Rules 1-163` into Model Weights](#the-post-training--rl-engineering-playbook-moving-rules-1163-into-model-weights)
-   - [The 3-Wave Horizon for Native Frontier Internalization (2027-2029+)](#the-3-wave-horizon-for-native-frontier-internalization-20272029)
-5. [Architecture Reference of the Discipline (`Rules 1-163`)](#5-architecture-reference-of-the-discipline-rules-1163)
+   - [The Post-Training & RL Engineering Playbook: Moving `Rules 1-163` into Model Weights](#the-post-training--rl-engineering-playbook-moving-rules-1-163-into-model-weights)
+   - [The 3-Wave Horizon for Native Frontier Internalization (2027-2029+)](#the-3-wave-horizon-for-native-frontier-internalization-2027-2029)
+5. [Architecture Reference of the Discipline (`Rules 1-163`)](#5-architecture-reference-of-the-discipline-rules-1-163)
 6. [Installation, Variant Equivalence & Practical Notes](#6-installation-variant-equivalence--practical-notes)
 7. [License & Public-Domain Dedication](#7-license--public-domain-dedication)
 
@@ -479,8 +479,8 @@ You are free to copy, modify, distribute, deploy in commercial or proprietary re
 
 <!-- RULE_STATS_START -->
 <!-- generated by copilot-instructions/tools/sync_readme_figures.py; do not edit by hand -->
-- Auto-loaded entry points: `.github/copilot-instructions.md` (22,165 bytes / 190 lines; package mirror `copilot-instructions/copilot-instructions.md`) and `GEMINI.md` (20,000 bytes / 186 lines; package mirror `copilot-instructions/GEMINI.md`).
-- On-demand rule packs: 13 packs totaling 347,422 bytes.
+- Auto-loaded entry points: `.github/copilot-instructions.md` (22,161 bytes / 190 lines; package mirror `copilot-instructions/copilot-instructions.md`) and `GEMINI.md` (19,994 bytes / 186 lines; package mirror `copilot-instructions/GEMINI.md`).
+- On-demand rule packs: 13 packs totaling 346,470 bytes.
 - Records: 510 total (`R-*` 201, `A-*` 110, `F-*` 143, `C-*` 42, plus `T-*`, `AX-*`, `G-*`).
-- Single-file full bundles: `copilot-instructions/dist/copilot-instructions.full.md` (371,422 bytes) and `copilot-instructions/dist/GEMINI.full.md` (369,257 bytes).
+- Single-file full bundles: `copilot-instructions/dist/copilot-instructions.full.md` (370,466 bytes) and `copilot-instructions/dist/GEMINI.full.md` (368,299 bytes).
 <!-- RULE_STATS_END -->

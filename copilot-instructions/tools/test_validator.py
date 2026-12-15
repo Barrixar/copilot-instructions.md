@@ -16,7 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from rules_common import PROJECT_ROOT_DOC_SIGNATURES, is_project_root_doc
 SYNTHETIC_README = """# `copilot-instructions.md` & `GEMINI.md`
 
-Rules 1–163
+Rules 1-163
 
 - `copilot-instructions/tools/validate_rules.py`
 - `copilot-instructions/tools/load_rules.py`
@@ -34,8 +34,8 @@ SYNTHETIC_ROOT_DOCS = {
     "README.md": SYNTHETIC_README,
     "MAINTAINING.md": "# Maintaining the Instruction System\n\nThis is the repository-level maintenance guide for changing the instruction corpus,\n",
     "DEPLOYMENT.md": "# Deployment\n\nThe project keeps all runtime support assets inside one package folder: `copilot-instructions/`.\n",
-    "MIGRATION.md": "# Migration Notes — Tiered Rule Corpus\n",
-    "CHANGELOG.md": "## 2026.12.1 — Tiered rule corpus compaction\n",
+    "MIGRATION.md": "# Migration Notes - Tiered Rule Corpus\n",
+    "CHANGELOG.md": "## 2026.12.1 - Tiered rule corpus compaction\n",
     "LICENSE": "This is free and unencumbered software released into the public domain.\n",
 }
 
@@ -165,7 +165,7 @@ def case_bundle_hash(tmp):
 def case_stale_readme(tmp):
     ws = make_fixture(tmp)
     p = ws / "README.md"
-    p.write_text(p.read_text(encoding="utf-8").replace("Rules 1–163", "Rules 1–125"), encoding="utf-8")
+    p.write_text(p.read_text(encoding="utf-8").replace("Rules 1-163", "Rules 1-125"), encoding="utf-8")
     r = subprocess.run([sys.executable, str(ws / PACKAGE / "tools/sync_readme_figures.py"), "--check"], cwd=ws,
                        capture_output=True, text=True, encoding="utf-8", errors="replace")
     assert r.returncode != 0, r.stdout + r.stderr
@@ -492,6 +492,28 @@ def case_binary_user_docs_do_not_crash(tmp):
     assert r.returncode == 0, r.stdout + r.stderr
     return "non-UTF8 user docs in deployed workspace are ignored safely"
 
+def case_generators_reproduce_committed_outputs(tmp):
+    ws = make_fixture(tmp)
+    tracked = [
+        ws / PACKAGE / "rules/manifest.json",
+        ws / PACKAGE / "rules/INDEX.md",
+        ws / PACKAGE / "copilot-instructions.md",
+        ws / PACKAGE / "GEMINI.md",
+        ws / PACKAGE / "dist/copilot-instructions.full.md",
+        ws / PACKAGE / "dist/GEMINI.full.md",
+        ws / PACKAGE / "dist/SHA256SUMS",
+        ws / ".github/copilot-instructions.md",
+        ws / "GEMINI.md",
+    ]
+    before = {p: p.read_bytes() for p in tracked}
+    for script in ("sync_rules_meta.py", "build_instruction_bundles.py"):
+        r = subprocess.run([sys.executable, str(ws / PACKAGE / "tools" / script)], cwd=ws,
+                           capture_output=True, text=True, encoding="utf-8", errors="replace")
+        assert r.returncode == 0, f"{script}: {r.stdout}{r.stderr}"
+    changed = [p.relative_to(ws).as_posix() for p in tracked if p.read_bytes() != before[p]]
+    assert not changed, f"generators changed committed outputs: {changed}"
+    return "metadata and bundle generators reproduce committed outputs"
+
 CASES = [case_clean, case_missing_id, case_duplicate_owner, case_broken_ref, case_unknown_shorthand,
          case_missing_phrase, case_over_budget_core, case_over_budget_pack, case_install_excludes_project_docs,
          case_schema_invalid, case_target_drift, case_bundle_hash, case_stale_readme, case_dead_alias,
@@ -504,7 +526,8 @@ CASES = [case_clean, case_missing_id, case_duplicate_owner, case_broken_ref, cas
          case_missing_readme_in_source_fails, case_project_doc_signature_mismatch_fails,
          case_maintaining_source_doc_required, case_installed_user_docs_do_not_trigger_source_mode,
          case_user_maintaining_heading_does_not_trigger_source_mode,
-         case_source_workflow_marker_requires_project_docs, case_binary_user_docs_do_not_crash]
+         case_source_workflow_marker_requires_project_docs, case_binary_user_docs_do_not_crash,
+         case_generators_reproduce_committed_outputs]
 
 def main():
     passed = 0
