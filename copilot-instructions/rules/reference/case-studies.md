@@ -12,7 +12,7 @@ The following real-world case studies illustrate the exact failure modes that mo
 *Hardening Commits: [`ad4c661c0c497a9bbfd7bfa3868621757a471307`](https://github.com/Barrixar/copilot-instructions.md/commit/ad4c661c0c497a9bbfd7bfa3868621757a471307) (`copilot-instructions.md`) & [`a067c3436557e52ceb8957ec703a04573394cf1e`](https://github.com/Barrixar/copilot-instructions.md/commit/a067c3436557e52ceb8957ec703a04573394cf1e) (`GEMINI.md`)*
 
 #### 1. The Clean-Room Scenario: A Bug Created-and Then Missed-by Both Frontier Models (`CompactionCoordinator.cpp:402-416`)
-In a C++ LSM-tree storage and write-ahead journal engine (`src/storage/CompactionCoordinator.cpp`), both **DeepSeek V4.1 Flash** and **Gemini 4 Argon** were given the **exact same clean-room refactoring/simplification task** with the **exact same session context build-up**, while already operating under the pre-`ad4c661`/`a067c34` edition of this instructions file (`Rules 1-117`).
+In a C++ LSM-tree storage and write-ahead journal engine (`src/storage/CompactionCoordinator.cpp`), both **DeepSeek V4.1 Flash** and **Gemini 4** were given the **exact same clean-room refactoring/simplification task** with the **exact same session context build-up**, while already operating under the pre-`ad4c661`/`a067c34` edition of this instructions file (`Rules 1-117`).
 
 In this engine's commit cycle (`StorageEngine::executeCommitCycle()`), two separate subsystems run back-to-back against a shared `SegmentWriter`:
 1. `compaction_coordinator_.mergeStagingRuns()` (in `CompactionCoordinator.cpp`), which merges intermediate staging runs and writes the compacted base checkpoint (`writeMergedCheckpoint`).
@@ -39,7 +39,7 @@ Here is the exact fix at `CompactionCoordinator.cpp:402-416` (along with the inl
 ```
 
 #### 2. Why Both Frontier Models Created the Bug-and Failed to Catch It Across Post-Delivery Review & Bug-Hunting Passes
-Not only did **DeepSeek V4.1 Flash** and **Gemini 4 Argon** both introduce the `nullptr` bug at `CompactionCoordinator.cpp:412` during their authoring turns, but when prompted immediately after delivery to run dedicated **code-review, regression, and bug-hunting passes** on the change set they had just delivered, **both models failed to find their own bug on Pass 1, and even survived a second audit pass that certified the change at line 412 as "inert."**
+Not only did **DeepSeek V4.1 Flash** and **Gemini 4** both introduce the `nullptr` bug at `CompactionCoordinator.cpp:412` during their authoring turns, but when prompted immediately after delivery to run dedicated **code-review, regression, and bug-hunting passes** on the change set they had just delivered, **both models failed to find their own bug on Pass 1, and even survived a second audit pass that certified the change at line 412 as "inert."**
 
 Why did two top-tier frontier models-even with `Rules 1-117` in context-both **create** this defect at `CompactionCoordinator.cpp:412` and then stare directly at it during post-delivery bug-hunting and declare a severe data-integrity regression "inert"? Because the scenario exploited **six compounding pre-trained cognitive traps** that lived specifically in the *cross-stage handoff between multiple edits in a change set*:
 
@@ -96,9 +96,9 @@ Once commits [`ad4c661`](https://github.com/Barrixar/copilot-instructions.md/com
 ```
 
 > **Empirical Verification Result:** When another agent later asked:
-> *"Did both DeepSeek V4.1 Flash and Gemini 4 Argon pinpoint the final target attachment (`line 412`) on the very first turn once `Rules 118-125` were added, or did one of the specific rules (like `Rule 119`'s substitution table or `Rule 122`'s stage-sequence model) do the heavy lifting in their reasoning output?"*
+> *"Did both DeepSeek V4.1 Flash and Gemini 4 pinpoint the final target attachment (`line 412`) on the very first turn once `Rules 118-125` were added, or did one of the specific rules (like `Rule 119`'s substitution table or `Rule 122`'s stage-sequence model) do the heavy lifting in their reasoning output?"*
 >
-> The answer was **Yes** to both: **both DeepSeek V4.1 Flash and Gemini 4 Argon pinpointed the exact line on the very first turn**, and the interlocking combination of `Rule 118` (ranking the surviving-line value substitution), `Rule 125` (the per-edit consequence and pairwise interaction table), `Rule 120` (identifying line 412 as the re-establishing write after the staging-run loop), `Rule 119` (the consuming-side substitution and out-of-band state table), and `Rule 122` (the cross-file stage-sequence trace through `JournalReplayer::applyInFlightMutations()`) directly drove their `<thought>` output to the defect.
+> The answer was **Yes** to both: **both DeepSeek V4.1 Flash and Gemini 4 pinpointed the exact line on the very first turn**, and the interlocking combination of `Rule 118` (ranking the surviving-line value substitution), `Rule 125` (the per-edit consequence and pairwise interaction table), `Rule 120` (identifying line 412 as the re-establishing write after the staging-run loop), `Rule 119` (the consuming-side substitution and out-of-band state table), and `Rule 122` (the cross-file stage-sequence trace through `JournalReplayer::applyInFlightMutations()`) directly drove their `<thought>` output to the defect.
 
 #### 4. Why `Rules 1-117` Weren't Enough at Authoring Time-And How Commits `ad4c661` / `a067c34` Also Prevent Designing the Bug in the First Place
 A crucial lesson of this clean-room case is that **both models already had `Rules 1-117` loaded when they authored the bug**. Why didn't `Rule 115` (the 8-row entity-relationship record), `Rule 99` (relationship closure), or `Rule 4` (shared-state consumer verification) stop them from writing `nullptr` at line 412 in the first place?
