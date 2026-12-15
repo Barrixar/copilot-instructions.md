@@ -31,6 +31,7 @@ PRECEDENCE = [
     {"subject": "R-109 vs R-110 vs R-126", "owner": "R-109", "overlap": ["R-110", "R-126"], "precedence": "R-109 names the generator for an absence claim; R-110 produces the member set for any quantifier; R-126 adds search surface, denominator, and sentinel control. All apply."},
     {"subject": "R-47 vs R-103", "owner": "R-47", "overlap": ["R-103"], "precedence": "R-47 governs state-machine lifecycle bifurcation; R-103 governs paired-signal balance across gates. Both apply."},
     {"subject": "R-136 vs R-21", "owner": "R-136", "overlap": ["R-21"], "precedence": "R-21 governs cross-artifact drift (one source or machine check); R-136 governs the governing extent a bound encodes. Both apply."},
+    {"subject": "R-context vs R-9/R-13/R-91", "owner": "R-context", "overlap": ["R-9", "R-13", "R-91"], "precedence": "R-9/R-13/R-91 govern worktree diff logging, baseline hierarchy and full-tree change-set reporting; R-context governs the workspace context ledger and immutable per-run snapshots. All apply."},
 ]
 
 HAZARDS = [

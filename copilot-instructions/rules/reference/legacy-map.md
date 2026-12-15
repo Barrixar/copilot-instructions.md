@@ -4362,3 +4362,11 @@ Baseline: archive/legacy-instructions/legacy-editions.tar.gz (GEMINI.md).
 | 4206 | L6121-L6128 | e0c42a39c075a68b | platform-delta | rules/core/platform-antigravity.md | R-start | signed-off: migration-author |
 | 4207 | L6130-L6130 | bbe21337dfb30506 | compressed-same-obligation | rules/packs/00-instruction-maintenance.md | G-closing | signed-off: migration-author |
 | 4208 | L6132-L6132 | 06e76a40705751ba | compressed-same-obligation | rules/packs/00-instruction-maintenance.md | G-closing | signed-off: migration-author |
+
+## Post-baseline records
+
+Records introduced after the frozen legacy baseline have no baseline paragraph mapping. They are listed here with their canonical owner destination and sign-off.
+
+| Record | Disposition | Destination | Sign-off |
+|---|---|---|---|
+| R-context | post-baseline | rules/packs/00-instruction-maintenance.md | signed-off: context-guard-integration |

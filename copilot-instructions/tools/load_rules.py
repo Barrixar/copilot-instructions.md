@@ -81,6 +81,7 @@ def main():
             ("verify external claim benchmark version", ["02-evidence-and-epistemics", "04-guards-refusals-exits", "12-addenda-universal"], "research", ["06-systems-memory-abi-binary"]),
             ("plain informational question", [], "info", ["01-edit-and-verification", "02-evidence-and-epistemics"]),
             ("cleanup README typo", ["01-edit-and-verification"], "edit", ["05-security-and-integrity", "06-systems-memory-abi-binary", "09-web-ui-client"]),
+            ("specialize agent-state.md ledger and backup baselines", ["00-instruction-maintenance", "01-edit-and-verification"], "edit", []),
         ]
         ok = True
         for task, expected, mode, forbidden in cases:

@@ -42,6 +42,7 @@ Edit only the canonical sources; generated files are built from them.
 | Rule packs | `copilot-instructions/rules/packs/00-instruction-maintenance.md` through `12-addenda-universal.md` | Manifest records, index rows, bundle content |
 | Exact phrases | `copilot-instructions/rules/core/exact-phrases.json` | Validated against both generated cores and bundles |
 | Long references / templates | `copilot-instructions/rules/reference/*.md`, `rules/templates/*.md` | Read on demand; not embedded in generated cores or bundles |
+| Embedded Agent Context Guard | `copilot-instructions/rules/core/protocol.md`, `rules/packs/00-instruction-maintenance.md` (`R-context`), `rules/templates/agent-state.md` | Slim section in both generated entry cores; workspace runtime `.agent-state.md` / `.agent-backup/` are not package assets |
 | Routing metadata | `copilot-instructions/tools/rules_common.py` (`PACK_META`, `PROFILES`, `CAPS`) | `rules/manifest.json`, router checks, budget checks |
 | Metadata generation | `copilot-instructions/tools/sync_rules_meta.py` (`PRECEDENCE`, `HAZARDS`) | `rules/manifest.json`, `rules/INDEX.md` |
 | Self-check reconciliation | `copilot-instructions/rules/core/self-check-reconciliation.md` | Appended to `dist/*.full.md` bundles; validated by `validate_rules.py` |

@@ -233,6 +233,122 @@ def case_missing_gemini_map(tmp):
     assert r.returncode != 0 and "GEMINI baseline" in r.stdout, r.stdout
     return "missing GEMINI edition legacy map fails"
 
+def case_post_baseline_record_missing(tmp):
+    ws = make_fixture(tmp)
+    p = ws / PACKAGE / "rules/reference/legacy-map.md"
+    text = p.read_text(encoding="utf-8")
+    row = "| R-context | post-baseline | rules/packs/00-instruction-maintenance.md | signed-off: context-guard-integration |"
+    assert row in text
+    p.write_text(text.replace(row, ""), encoding="utf-8")
+    r = run_validator(ws)
+    assert r.returncode != 0 and "missing manifest record coverage" in r.stdout and "R-context" in r.stdout, r.stdout
+    return "missing post-baseline legacy-map record fails"
+
+def case_post_baseline_record_unknown(tmp):
+    ws = make_fixture(tmp)
+    p = ws / PACKAGE / "rules/reference/legacy-map.md"
+    text = p.read_text(encoding="utf-8")
+    row = "| R-context | post-baseline | rules/packs/00-instruction-maintenance.md | signed-off: context-guard-integration |"
+    assert row in text
+    p.write_text(text.replace(row, row + "\n| R-ghost | post-baseline | rules/packs/00-instruction-maintenance.md | signed-off: test |"), encoding="utf-8")
+    r = run_validator(ws)
+    assert r.returncode != 0 and "absent from manifest" in r.stdout and "R-ghost" in r.stdout, r.stdout
+    return "unknown post-baseline legacy-map record fails"
+
+def case_post_baseline_record_wrong_destination(tmp):
+    ws = make_fixture(tmp)
+    p = ws / PACKAGE / "rules/reference/legacy-map.md"
+    text = p.read_text(encoding="utf-8")
+    old = "| R-context | post-baseline | rules/packs/00-instruction-maintenance.md | signed-off: context-guard-integration |"
+    new = "| R-context | post-baseline | rules/packs/01-edit-and-verification.md | signed-off: context-guard-integration |"
+    assert old in text
+    p.write_text(text.replace(old, new), encoding="utf-8")
+    r = run_validator(ws)
+    assert r.returncode != 0 and "destination mismatch" in r.stdout, r.stdout
+    return "post-baseline destination mismatch fails"
+
+def case_post_baseline_record_invalid_disposition(tmp):
+    ws = make_fixture(tmp)
+    p = ws / PACKAGE / "rules/reference/legacy-map.md"
+    text = p.read_text(encoding="utf-8")
+    old = "| R-context | post-baseline | rules/packs/00-instruction-maintenance.md | signed-off: context-guard-integration |"
+    new = "| R-context | baseline | rules/packs/00-instruction-maintenance.md | signed-off: context-guard-integration |"
+    assert old in text
+    p.write_text(text.replace(old, new), encoding="utf-8")
+    r = run_validator(ws)
+    assert r.returncode != 0 and "invalid disposition" in r.stdout, r.stdout
+    return "post-baseline invalid disposition fails"
+
+def case_post_baseline_record_duplicate_baseline(tmp):
+    ws = make_fixture(tmp)
+    p = ws / PACKAGE / "rules/reference/legacy-map.md"
+    text = p.read_text(encoding="utf-8")
+    old = "| R-context | post-baseline | rules/packs/00-instruction-maintenance.md | signed-off: context-guard-integration |"
+    new = "| R-1 | post-baseline | rules/packs/01-edit-and-verification.md | signed-off: context-guard-integration |"
+    assert old in text
+    p.write_text(text.replace(old, new), encoding="utf-8")
+    r = run_validator(ws)
+    assert r.returncode != 0 and "also mapped in baseline rows" in r.stdout, r.stdout
+    return "post-baseline duplicate baseline mapping fails"
+
+def case_post_baseline_trailing_section_ignored(tmp):
+    ws = make_fixture(tmp)
+    p = ws / PACKAGE / "rules/reference/legacy-map.md"
+    text = p.read_text(encoding="utf-8")
+    marker = "| R-context | post-baseline | rules/packs/00-instruction-maintenance.md | signed-off: context-guard-integration |"
+    assert marker in text
+    p.write_text(text + "\n\n## Later notes\n\n| a | b |\n| --- | --- |\n", encoding="utf-8")
+    r = run_validator(ws)
+    assert r.returncode == 0, r.stdout
+    return "post-baseline parser stops at later section"
+
+def case_post_baseline_record_malformed(tmp):
+    ws = make_fixture(tmp)
+    p = ws / PACKAGE / "rules/reference/legacy-map.md"
+    text = p.read_text(encoding="utf-8")
+    old = "| R-context | post-baseline | rules/packs/00-instruction-maintenance.md | signed-off: context-guard-integration |"
+    new = "| R-context | post-baseline | rules/packs/00-instruction-maintenance.md |"
+    assert old in text
+    p.write_text(text.replace(old, new), encoding="utf-8")
+    r = run_validator(ws)
+    assert r.returncode != 0 and "expected 4" in r.stdout, r.stdout
+    return "malformed post-baseline row fails"
+
+def case_post_baseline_record_missing_signoff(tmp):
+    ws = make_fixture(tmp)
+    p = ws / PACKAGE / "rules/reference/legacy-map.md"
+    text = p.read_text(encoding="utf-8")
+    old = "| R-context | post-baseline | rules/packs/00-instruction-maintenance.md | signed-off: context-guard-integration |"
+    new = "| R-context | post-baseline | rules/packs/00-instruction-maintenance.md | reviewed |"
+    assert old in text
+    p.write_text(text.replace(old, new), encoding="utf-8")
+    r = run_validator(ws)
+    assert r.returncode != 0 and "missing review sign-off" in r.stdout, r.stdout
+    return "post-baseline missing review sign-off fails"
+
+def case_post_baseline_record_missing_destination(tmp):
+    ws = make_fixture(tmp)
+    p = ws / PACKAGE / "rules/reference/legacy-map.md"
+    text = p.read_text(encoding="utf-8")
+    old = "| R-context | post-baseline | rules/packs/00-instruction-maintenance.md | signed-off: context-guard-integration |"
+    new = "| R-context | post-baseline | rules/packs/99-missing.md | signed-off: context-guard-integration |"
+    assert old in text
+    p.write_text(text.replace(old, new), encoding="utf-8")
+    r = run_validator(ws)
+    assert r.returncode != 0 and "post-baseline destination missing" in r.stdout, r.stdout
+    return "post-baseline missing destination fails"
+
+def case_post_baseline_record_duplicate_post(tmp):
+    ws = make_fixture(tmp)
+    p = ws / PACKAGE / "rules/reference/legacy-map.md"
+    text = p.read_text(encoding="utf-8")
+    old = "| R-context | post-baseline | rules/packs/00-instruction-maintenance.md | signed-off: context-guard-integration |"
+    assert old in text
+    p.write_text(text.replace(old, old + "\n" + old), encoding="utf-8")
+    r = run_validator(ws)
+    assert r.returncode != 0 and "duplicate post-baseline record" in r.stdout, r.stdout
+    return "duplicate post-baseline record fails"
+
 def case_archive_line_count(tmp):
     ws = make_fixture(tmp)
     p = ws / PACKAGE / "archive/legacy-instructions/SHA256SUMS"
@@ -518,7 +634,13 @@ CASES = [case_clean, case_missing_id, case_duplicate_owner, case_broken_ref, cas
          case_missing_phrase, case_over_budget_core, case_over_budget_pack, case_install_excludes_project_docs,
          case_schema_invalid, case_target_drift, case_bundle_hash, case_stale_readme, case_dead_alias,
          case_duplicate_alias, case_broken_link, case_over_budget_profile, case_index_drift,
-         case_broken_anchor, case_missing_gemini_map, case_archive_line_count, case_load_rules_missing_pack,
+         case_broken_anchor, case_missing_gemini_map, case_post_baseline_record_missing,
+         case_post_baseline_record_unknown, case_post_baseline_record_wrong_destination,
+         case_post_baseline_record_invalid_disposition, case_post_baseline_record_duplicate_baseline,
+         case_post_baseline_trailing_section_ignored, case_post_baseline_record_malformed,
+         case_post_baseline_record_missing_signoff, case_post_baseline_record_missing_destination,
+         case_post_baseline_record_duplicate_post,
+         case_archive_line_count, case_load_rules_missing_pack,
          case_install_tree_layout, case_install_single_platforms_validate,
          case_missing_root_target_requires_marker, case_missing_public_path_prefix,
          case_missing_tool_path, case_install_subtree_refusal, case_single_platform_ignores_unrelated_root,

@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0.0",
- "ruleset_version": "2026.12.1",
+ "ruleset_version": "2026.12.2",
  "legacy_baseline": {
   "commit": "bd2ca2a209c355b480b1a2a50433c5bf7ecd4c7a",
   "copilot_sha256": "62dc266eef787a365a5350a6b29af96c4be4b8da46a02e145707ec372b07b792",
@@ -348,7 +348,8 @@
     "GEMINI.md",
     "AGENTS.md",
     "rules maintenance",
-    "customization file"
+    "customization file",
+    "agent-state"
    ],
    "requires": [
     "01-edit-and-verification"
@@ -541,6 +542,16 @@
     "R-21"
    ],
    "precedence": "R-21 governs cross-artifact drift (one source or machine check); R-136 governs the governing extent a bound encodes. Both apply."
+  },
+  {
+   "subject": "R-context vs R-9/R-13/R-91",
+   "owner": "R-context",
+   "overlap": [
+    "R-9",
+    "R-13",
+    "R-91"
+   ],
+   "precedence": "R-9/R-13/R-91 govern worktree diff logging, baseline hierarchy and full-tree change-set reporting; R-context governs the workspace context ledger and immutable per-run snapshots. All apply."
   }
  ],
  "hazards": [
@@ -14003,6 +14014,42 @@
    ],
    "schema_version": "1.0.0",
    "content_hash": "2080dea2b69ef463f228311575aa31dbb9a0390b97d3b306c5fc862ef6fb5c35"
+  },
+  {
+   "id": "R-context",
+   "legacy": "Context continuity and run baselines",
+   "title": "Embedded Agent Context Guard",
+   "pack": "00-instruction-maintenance",
+   "owner": "rules/packs/00-instruction-maintenance.md",
+   "severity": "P0",
+   "triggers": [
+    "instruction file",
+    "customization",
+    "copilot-instructions",
+    "GEMINI.md",
+    "AGENTS.md"
+   ],
+   "requires": [
+    "01-edit-and-verification"
+   ],
+   "see_also": [
+    "R-1",
+    "R-111",
+    "R-12",
+    "R-13",
+    "R-145",
+    "R-41",
+    "R-5.1",
+    "R-9",
+    "R-91"
+   ],
+   "status": "active",
+   "supersedes": [],
+   "aliases": [
+    "Context continuity and run baselines"
+   ],
+   "schema_version": "1.0.0",
+   "content_hash": "f5f229e236effae416240f8b1a1b3c3bd1331a16cfe8cd0e46c0d3ae011ce048"
   },
   {
    "id": "R-0.10",

@@ -32,7 +32,7 @@ Every normative record in a pack or core file uses this compact form (catalogue 
 
 ## Merge and change policy
 
-- Never renumber existing rules or legacy IDs. New rules append new numbers, add a manifest record, and carry trigger/action/evidence/failure-signature/precedence.
+- Never renumber existing rules or legacy IDs. New rules append new numbers, add a manifest record, and carry trigger/action/evidence/failure-signature/precedence. Post-baseline records with no legacy paragraph source are listed with owner and sign-off in the `## Post-baseline records` table of `reference/legacy-map.md`.
 - Merging a rule into another owner requires a completed merge-equivalence record in `rules/reference/merge-equivalence.md` and a precedence row in the manifest; otherwise keep both records and record precedence instead.
 - Every change updates `manifest.json`, generated `INDEX.md`, affected packs, root `README.md` figures/ranges/anchors, and `legacy-map.md` when a source mapping changes, then runs `python copilot-instructions/tools/validate_rules.py`, `python copilot-instructions/tools/test_validator.py`, `python copilot-instructions/tools/measure_context.py`, `python copilot-instructions/tools/load_rules.py --check`, `python copilot-instructions/tools/sync_readme_figures.py --check`, and (when rules change) the regression corpus checks in `validation/`.
 - Archive: `archive/legacy-instructions/` holds the frozen pre-compaction baseline and checksums; it is never routed or auto-loaded.

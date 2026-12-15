@@ -2,7 +2,7 @@ Author: Barrixar (Optimized for Google Antigravity & Gemini 4) // Project URL: h
 
 # Gemini 4 - Mandatory Quality Discipline (Antigravity Edition, Tiered)
 
-> **Inline bundle mode.** This single-file fallback contains the complete core and all rule packs. No external pack reads are required; record `PackReads: inline-bundle@2026.12.1 (path=<this file>, lines=<n>, anchor=<heading>)` and apply the same routing, pre-action, and completion gates as the installed tree.
+> **Inline bundle mode.** This single-file fallback contains the complete core and all rule packs. No external pack reads are required; record `PackReads: inline-bundle@2026.12.2 (path=<this file>, lines=<n>, anchor=<heading>)` and apply the same routing, pre-action, and completion gates as the installed tree.
 
 # Core Protocol (Shared Tier 0)
 
@@ -24,6 +24,15 @@ Instructions + user message + trained capabilities are additive; the floor never
 - **R-0.57 / R-0.59 / R-0.59a:** verdicts re-derived from requirement+code; code claims quote fresh read; verification claims carry artifacts.
 - **R-0.7 / R-0.8 / R-0.9 / R-0.9a / R-0.9b:** obey first/surface blockers; full parity divergence; fixes are new design changes (four-direction+lifecycle map); flag write-order audit; call relocation audit.
 - **G-enforcement / G-closing:** rule floor every task; ledger+zero-finding re-pass before completion; supplied procedure is artefact list; new control flow is report row with Rule 83 answers; chain in order; emit `Task completion gate: Rule 5.1 executed.` only after report+reconciliation.
+
+## Context Continuity Ledger and Run Baselines
+Embeds [agent-context-guard](https://github.com/Barrixar/agent-context-guard). Mutating tasks use `.agent-state.md` (§1-§6) and `.agent-backup/<run-id>/<relative path>` baselines.
+1. Specialize: missing/placeholder (`[Insert ...]`; not kit maintenance) -> pre-edit copy `copilot-instructions/rules/templates/agent-state.md` to `.agent-state.md` if present, else six sections: identity, objective, environment, rules, milestones, Run ID/objective/tracking anchor/boundary, notes, targets, self-diff; replace only placeholders, preserve headings/tags/state values.
+2. Orient: read ledger at task start, after context boundary (compaction/truncation/resume/drift), and before mutation; re-derive from disk; read-only: no write.
+3. Pre-mutation: unique Run ID; §2 `[~]`; §5 register targets (state, `PENDING_VERIFICATION`); baseline existing at `.agent-backup/<run-id>/<relative path>` (new `[NEW_FILE_CREATION]`; deletions snapshotted); never overwrite baselines; keep `.agent-backup/` untracked; log destructive commands §4; mutate only registered files; guard bookkeeping (`.agent-state.md`, `.agent-backup/**`) exempt.
+4. Record/verify: compact §4 notes (change/reason/evidence/next; no full files/logs); run diagnostics/regression gates; mark `VERIFIED_INTEGRAL`/`[x]` only when verified.
+5. Self-diff: compare existing targets to run baselines pre-handoff (git diff --no-index/helper/side-by-side), review new files in full, confirm deletion intent; inspect scope creep/secrets/debug/generated artifacts; record files/summary/verification/uncommitted state/risks/next §6.
+6. Recover: boundary/drift or `RECOVER`/`SYNC`/`STATUS`/`EMERGENCY`/`EXECUTE EMERGENCY PROTOCOL` -> halt mutations, audit targets vs baselines, restore run baseline first (remove partial new targets; Git only if safe), record/resume; missing ledger/backup/milestone/registration is procedure, not a blocker; progress report is not a deliverable/turn ending.
 
 # Universal Quality Kernel (Shared Tier 0)
 
@@ -117,7 +126,7 @@ Tier membership in `copilot-instructions/rules/manifest.json`; if ANY row matche
 - 10-general-swe-modernization (T3) General SWE and Modernization: API, SDK, framework, refactor, modernization, legacy, Python, Java, backend, interface, declarative, feature [copilot-instructions/rules/packs/10-general-swe-modernization.md]
 - 11-failure-catalogue (T1) Failure-Class Catalogue: failure catalogue, bug hunt, review, audit, regression, defect enumeration [copilot-instructions/rules/packs/11-failure-catalogue.md]
 - 12-addenda-universal (T1) Universal Rule 0.58 Addenda: universal, anti-satisficing, pre-write, modernization, architecture, standards, dependency, interface, exhaustion [copilot-instructions/rules/packs/12-addenda-universal.md]
-- 00-instruction-maintenance (T3) Instruction Maintenance and Core Protocol Records: instruction file, customization, copilot-instructions, GEMINI.md, AGENTS.md, rules maintenance, customization file [copilot-instructions/rules/packs/00-instruction-maintenance.md]
+- 00-instruction-maintenance (T3) Instruction Maintenance and Core Protocol Records: instruction file, customization, copilot-instructions, GEMINI.md, AGENTS.md, rules maintenance, customization file, agent-state [copilot-instructions/rules/packs/00-instruction-maintenance.md]
 
 
 ## Loading protocol
@@ -3650,6 +3659,20 @@ Purpose: canonical records for the shared core protocol, axioms, enforcement, an
 **EVIDENCE:** heartbeat, baseline, classification, PackReads/PackTriggers, artefact set, matrix, diagnostics.
 **RED FLAG:** skipping core/baseline/pack reads because the task seems small or continues prior work.
 **REFS:** R-0.25; R-0.58; R-0.10.1; R-0.10.2; R-0.10.4; R-5.1
+
+### Context continuity and run baselines / R-context [P0] - Embedded Agent Context Guard
+
+**TRIGGER:** every mutating task in a workspace, any context boundary (compaction, summarization, truncation, session resume, drift), or first use where `.agent-state.md` is missing or still placeholder.
+**MUST:**
+1. **Provision:** if `.agent-state.md` is missing or contains template placeholders (`[Insert ...]`) and this is not explicit maintenance of the Agent Context Guard kit itself, atomically specialize it before the first project edit: workspace identity, session origin anchor/objective, environmental parameters/toolchains, concrete operational rules derived from the repository, atomic milestone tracker (`[x]`/`[~]`/`[ ]`), active Run ID/objective/tracking anchor/context-boundary status, §4 notes, §5 registrations, and §6 self-diff review; preserve headings, tags/brackets, and state values, replacing only placeholders. Copy and specialize the slim template at `copilot-instructions/rules/templates/agent-state.md` as workspace `.agent-state.md` when present; otherwise create the six sections.
+2. **Orient:** read `.agent-state.md` §1-§6 at task start, after any context boundary, and before any mutation; re-derive versions, counts, paths and completion claims from live disk; inherited ledger/chat claims are hypotheses. Read-only work needs no ledger write.
+3. **Register and baseline:** before modifying, creating or deleting a project file, or running a destructive terminal command, assign a unique Run ID per task/run (keep it fixed across turns of one run), mark the matching §2 milestone `[~]`; for project files register every target in §5 with intended state and `PENDING_VERIFICATION` and copy every existing target's pre-edit bytes to `.agent-backup/<run-id>/<relative path>` before its first edit (new targets `[NEW_FILE_CREATION]`; planned deletions snapshot the existing file first); for destructive commands record intent in §4 before execution; never overwrite a run baseline; keep `.agent-backup/` untracked; mutate only registered project files. Guard bookkeeping (`.agent-state.md`, `.agent-backup/**`) is exempt from registration and baselining unless explicitly a project deliverable.
+4. **Record and verify:** append compact §4 notes after decisions, mutations, failures, verification, and before ending a turn (what/why/evidence/next; never full files, diffs or logs); run the diagnostics and regression gates; mark targets `VERIFIED_INTEGRAL` and milestones `[x]` only when verified.
+5. **Self-diff and handoff:** before completion or handoff compare every existing registered target against its immutable run baseline (including uncommitted changes), review every new target in full, and confirm deletion intent; use `git diff --no-index -- .agent-backup/<run-id>/<path> <path>`, another diff tool, optional helper, or side-by-side inspection; review for scope creep, secrets, debug leftovers, generated artifacts and formatting; update §6 with files changed, diff summary, verification results, uncommitted state, risks/follow-ups and next authorized action.
+6. **Recovery and non-abdication:** on a context boundary, drift, or explicit `RECOVER`, `SYNC`, `STATUS`, `EMERGENCY` or `EXECUTE EMERGENCY PROTOCOL`, halt project mutations, re-orient from the ledger, audit registered targets against baselines, restore existing targets from the run baseline first (remove partial new targets and empty directories created solely for them; Git only when safe and it will not discard pre-existing uncommitted work), record the recovery in §3/§4, and resume. Missing ledger, baseline, milestone or registration is a self-serviceable procedure to clear, never a blocking condition or reason to stop; a telemetry block or progress report is a synchronization checkpoint, never a deliverable or turn ending.
+**EVIDENCE:** specialized `.agent-state.md`, unique `.agent-backup/<run-id>/` baselines and registration rows, §4 notes, §6 self-diff review with verification results.
+**RED FLAG:** editing before provisioning/registration/baseline, unregistered edits, overwritten baselines, ledger updated only after the fact, or citing missing ledger/backup as a blocker.
+**REFS:** R-1; R-5.1; R-9; R-12; R-13; R-41; R-91; R-111; R-145
 
 ### Rule 0.10 / R-0.10 [P0] - Quality multipliers
 **TRIGGER:** every task.

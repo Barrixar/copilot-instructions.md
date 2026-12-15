@@ -11,6 +11,7 @@
 | Axiom VII | AX-VII | Guard, refusal, and boundary integrity | 00-instruction-maintenance | P0 | instruction file, customization, copilot-instructions | Axiom VII | active |
 | Axioms | G-axioms | Universal anti-satisficing meta-axioms | 00-instruction-maintenance | P0 | instruction file, customization, copilot-instructions | Axioms | active |
 | Closing gate - heartbeat chain | G-closing | Closing gate - heartbeat chain | 00-instruction-maintenance | P0 | instruction file, customization, copilot-instructions | Closing gate - heartbeat chain | active |
+| Context continuity and run baselines | R-context | Embedded Agent Context Guard | 00-instruction-maintenance | P0 | instruction file, customization, copilot-instructions | Context continuity and run baselines | active |
 | Critical Task-Start Order | R-start | Ordered startup gate | 00-instruction-maintenance | P0 | instruction file, customization, copilot-instructions | Critical Task-Start Order | active |
 | Enforcement | G-enforcement | Enforcement rules | 00-instruction-maintenance | P0 | instruction file, customization, copilot-instructions | Enforcement | active |
 | Rule 0.10 | R-0.10 | Quality multipliers | 00-instruction-maintenance | P0 | instruction file, customization, copilot-instructions | Rule 0.10 | active |

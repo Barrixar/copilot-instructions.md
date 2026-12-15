@@ -1,6 +1,6 @@
 # Behavioral Regression Corpus Results
-Generated: 2026-12-15T09:57:42.049234+00:00
-Fixtures: 43 | Passed: 43 | Failed: 0
+Generated: 2026-12-15T19:00:52.525018+00:00
+Fixtures: 44 | Passed: 44 | Failed: 0
 Deterministic route/ID/ablation/core-text checks and deterministic core-only/routed/full-load profile assignments were executed. Model-parameterized behavioral runs are recorded as not executed in this environment and are not claimed as passing.
 
 | Fixture | Family | Status | Route |
@@ -41,6 +41,7 @@ Deterministic route/ID/ablation/core-text checks and deterministic core-only/rou
 | HR-34 | masked alternate | pass | 01-edit-and-verification, 02-evidence-and-epistemics, 03-change-set-audit, 04-guards-refusals-exits, 11-failure-catalogue, 12-addenda-universal |
 | HR-35 | investigation | pass | 01-edit-and-verification, 02-evidence-and-epistemics, 03-change-set-audit, 04-guards-refusals-exits, 11-failure-catalogue, 12-addenda-universal |
 | HR-36 | rule width | pass | 01-edit-and-verification, 02-evidence-and-epistemics, 03-change-set-audit, 04-guards-refusals-exits, 08-pipelines-state-numerics, 11-failure-catalogue, 12-addenda-universal |
+| HR-37 | context continuity | pass | 01-edit-and-verification, 04-guards-refusals-exits, 10-general-swe-modernization, 11-failure-catalogue, 12-addenda-universal, 00-instruction-maintenance |
 | NEG-01 | negative/trivial | pass |  |
 | NEG-02 | negative/doc typo | pass | 01-edit-and-verification, 04-guards-refusals-exits, 10-general-swe-modernization, 11-failure-catalogue, 12-addenda-universal |
 | NEG-03 | negative/ambiguous | pass | 01-edit-and-verification, 04-guards-refusals-exits, 10-general-swe-modernization, 11-failure-catalogue, 12-addenda-universal |

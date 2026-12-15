@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.2 - Embedded Agent Context Guard context continuity
+
+- Embedded a slim, script-free [Agent Context Guard](https://github.com/Barrixar/agent-context-guard) contract in the shared Tier 0 core (`copilot-instructions/rules/core/protocol.md`), so both generated entry files (`.github/copilot-instructions.md` and `GEMINI.md`) automatically require ledger specialization, `.agent-state.md` orientation/notes, pre-mutation registration with immutable `.agent-backup/<run-id>/<relative path>` baselines, §6 self-diff review, and context-boundary recovery.
+- Added canonical post-baseline record `R-context` to `copilot-instructions/rules/packs/00-instruction-maintenance.md`, a precedence row against `R-9`/`R-13`/`R-91`, the slim ledger template `copilot-instructions/rules/templates/agent-state.md`, and `agent-state` routing for pack 00.
+- Extended `validate_rules.py` with post-baseline records table validation in `legacy-map.md` (manifest coverage, destination-owner match, duplicate/section-boundary checks), added post-baseline fixtures, a router case, a context-continuity corpus fixture, and core-text checks for both generated entry files.
+- Documented the embedded system's identity, embedding mechanism, rationale, and gains in `README.md`, deployment runtime artifacts in `DEPLOYMENT.md`, source ownership in `MAINTAINING.md`, and post-compaction notes in `MIGRATION.md`.
+
 ## 2026.12.1 - Tiered rule corpus compaction
 
 - Replaced monolithic ~1.3 MB editions with a generated small Tier 0 core and 13 on-demand packs (`copilot-instructions/rules/packs/00`-`12`).

@@ -5,9 +5,10 @@ That package contains `rules/`, `dist/`, `archive/`, `tools/`, `validation/`, an
 core mirrors. The repository's project documentation and license (`README.md`, `MAINTAINING.md`,
 `DEPLOYMENT.md`, `MIGRATION.md`, `CHANGELOG.md`, `LICENSE`) stay at the repository root and are
 not copied into developer workspaces. Add future support folders and generated assets inside
-this package too; only the auto-loaded platform entry points live at the workspace root.
-Copying the package into a target repository does not scatter new folders across the repository
-root.
+this package too; at install time only the auto-loaded platform entry points live at the workspace
+root. Copying the package into a target repository does not scatter new folders across the
+repository root; the embedded Agent Context Guard runtime later creates workspace-root
+`.agent-state.md` and `.agent-backup/` runtime state (not package assets) by design.
 
 Two generated entry files must sit at the target repository root because the IDEs auto-load
 them from fixed locations:
@@ -95,7 +96,20 @@ copilot-instructions/dist/GEMINI.full.md              -> <target-repository>/GEM
 ```
 
 Bundle mode is self-contained but does not provide on-demand pack routing or the package
-tools inside the target repository.
+tools inside the target repository, and it omits `copilot-instructions/rules/templates/agent-state.md`;
+the embedded contract's when-present fallback creates the six ledger sections directly.
+
+## Agent Context Guard runtime artifacts
+
+The generated entry cores embed a slim [Agent Context Guard](https://github.com/Barrixar/agent-context-guard)
+contract that works without scripts or installer changes. On the first mutating task in a target
+workspace the agent specializes `<target-repository>/.agent-state.md` from
+`copilot-instructions/rules/templates/agent-state.md` when present and creates immutable pre-edit
+snapshots under `<target-repository>/.agent-backup/<run-id>/`. Add `.agent-backup/` to the target
+repository's `.gitignore`; `.agent-state.md` is the durable workspace ledger and may be committed
+or ignored per team policy. The optional upstream `tools/context_guard.py` helper and the full
+`.context-guard.md` / `.crash-remediation.md` files are not copied by the installer; copy them
+from the upstream project only when a workspace wants that extra tooling.
 
 ## Verify and update an installed package
 

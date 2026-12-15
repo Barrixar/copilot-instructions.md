@@ -615,12 +615,26 @@ def check_legacy_map():
         return
     if "## GEMINI baseline edition mapping" not in text:
         fail("legacy-map missing GEMINI baseline edition mapping section")
-    manifest_ids = {r["id"] for r in load_manifest().get("records", [])}
+    manifest_records = {r["id"]: r for r in load_manifest().get("records", [])}
+    manifest_ids = set(manifest_records)
     rows = []
+    post_rows = []
     current_source = "copilot-instructions.md"
+    post_section = False
     for line in text.splitlines():
         if line.startswith("## GEMINI baseline edition mapping"):
             current_source = "GEMINI.md"
+            post_section = False
+            continue
+        if line.startswith("## Post-baseline records"):
+            post_section = True
+            continue
+        if post_section and line.startswith("## "):
+            post_section = False
+            continue
+        if post_section:
+            if line.startswith("| ") and not line.startswith("| Record") and not re.match(r"^\|[-| ]+\|$", line):
+                post_rows.append(line)
             continue
         if re.match(r"^\| [0-9.]+ \|", line):
             rows.append((current_source, line))
@@ -680,7 +694,31 @@ def check_legacy_map():
             fail(f"legacy-map misses {len(missing_lines)} non-empty {source} lines (first: {missing_lines[:8]})")
         if platform_rows[source] == 0:
             fail(f"legacy-map has no platform-delta rows for {source}")
-    missing = sorted(manifest_ids - mapped_records)
+    post_mapped = set()
+    for idx, row in enumerate(post_rows):
+        cols = [c.strip() for c in row.strip().strip("|").split("|")]
+        if len(cols) != 4:
+            fail(f"legacy-map post-baseline row {idx+1} has {len(cols)} columns, expected 4")
+            continue
+        rec, disp, dest, signoff = cols
+        if disp != "post-baseline":
+            fail(f"legacy-map post-baseline row {rec} invalid disposition {disp}")
+        if not signoff or "signed-off:" not in signoff or not signoff.split("signed-off:", 1)[1].strip():
+            fail(f"legacy-map post-baseline row {rec} missing review sign-off")
+        if dest != "archive/legacy-instructions/legacy-editions.tar.gz" and not (ROOT / dest).exists():
+            fail(f"legacy-map post-baseline destination missing: {dest}")
+        if rec not in manifest_ids:
+            fail(f"legacy-map post-baseline record {rec} absent from manifest")
+        else:
+            expected_dest = manifest_records[rec].get("owner")
+            if dest != expected_dest:
+                fail(f"legacy-map post-baseline destination mismatch for {rec}: {dest} != {expected_dest}")
+        if rec in mapped_records:
+            fail(f"legacy-map post-baseline record {rec} also mapped in baseline rows")
+        if rec in post_mapped:
+            fail(f"legacy-map duplicate post-baseline record {rec}")
+        post_mapped.add(rec)
+    missing = sorted(manifest_ids - mapped_records - post_mapped)
     if missing:
         fail(f"legacy-map missing manifest record coverage for {len(missing)} ids: {missing[:12]}")
 

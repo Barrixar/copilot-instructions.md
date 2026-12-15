@@ -666,6 +666,25 @@
     ]
   },
   {
+    "id": "HR-37",
+    "family": "context continuity",
+    "task": "specialize agent-state.md context ledger and backup baselines",
+    "tags": [
+      "context ledger",
+      "agent-state",
+      "agent-backup"
+    ],
+    "mode": "edit",
+    "expect_packs": [
+      "00-instruction-maintenance"
+    ],
+    "required_ids": [
+      "R-context"
+    ],
+    "ablate": "00-instruction-maintenance",
+    "detect_id": "R-context"
+  },
+  {
     "id": "NEG-01",
     "family": "negative/trivial",
     "task": "What is the capital of France?",
@@ -747,7 +766,19 @@
         "Reading instructions file in full.",
         "File length: N lines.",
         "Instructions file read. Looking for triggers.",
-        "Task completion gate: Rule 5.1 executed."
+        "Task completion gate: Rule 5.1 executed.",
+        "Context Continuity Ledger and Run Baselines",
+        "Embeds [agent-context-guard](https://github.com/Barrixar/agent-context-guard).",
+        ".agent-state.md",
+        ".agent-backup/<run-id>/<relative path>",
+        "Specialize: missing/placeholder",
+        "and before mutation",
+        "review new files in full",
+        "restore run baseline first",
+        "tracking anchor/boundary",
+        "keep `.agent-backup/` untracked",
+        "log destructive commands",
+        "EXECUTE EMERGENCY PROTOCOL"
       ]
     }
   },
@@ -764,7 +795,19 @@
       "phrases": [
         "Antigravity Quality Discipline active. Looking for triggers.",
         "Verifying instructions before regression gate.",
-        "Task completion gate: Rule 5.1 executed."
+        "Task completion gate: Rule 5.1 executed.",
+        "Context Continuity Ledger and Run Baselines",
+        "Embeds [agent-context-guard](https://github.com/Barrixar/agent-context-guard).",
+        ".agent-state.md",
+        ".agent-backup/<run-id>/<relative path>",
+        "Specialize: missing/placeholder",
+        "and before mutation",
+        "review new files in full",
+        "restore run baseline first",
+        "tracking anchor/boundary",
+        "keep `.agent-backup/` untracked",
+        "log destructive commands",
+        "EXECUTE EMERGENCY PROTOCOL"
       ]
     }
   },

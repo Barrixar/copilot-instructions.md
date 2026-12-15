@@ -91,7 +91,7 @@ def required_root_targets():
         raise ValueError(f"malformed: {data!r}")
     return {rel for rel, platform in ROOT_TARGET_PLATFORMS.items() if platform in platforms}
 
-RULESET_VERSION = "2026.12.1"
+RULESET_VERSION = "2026.12.2"
 SCHEMA_VERSION = "1.0.0"
 
 PACK_META = [
@@ -132,7 +132,7 @@ PACK_META = [
      "triggers": ["universal", "anti-satisficing", "pre-write", "modernization", "architecture", "standards", "dependency", "interface", "exhaustion"],
      "requires": [], "see_also": ["01-edit-and-verification"]},
     {"id": "00-instruction-maintenance", "title": "Instruction Maintenance and Core Protocol Records", "tier": "T3",
-     "triggers": ["instruction file", "customization", "copilot-instructions", "GEMINI.md", "AGENTS.md", "rules maintenance", "customization file"],
+     "triggers": ["instruction file", "customization", "copilot-instructions", "GEMINI.md", "AGENTS.md", "rules maintenance", "customization file", "agent-state"],
      "requires": ["01-edit-and-verification"], "see_also": ["12-addenda-universal"]},
 ]
 PACK_BY_ID = {p["id"]: p for p in PACK_META}

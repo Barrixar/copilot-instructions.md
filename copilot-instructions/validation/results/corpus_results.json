@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T09:57:42.049234+00:00",
-  "fixtures": 43,
-  "passed": 43,
+  "generated": "2026-12-15T19:00:52.525018+00:00",
+  "fixtures": 44,
+  "passed": 44,
   "failed": 0,
   "failures": [],
   "model_runs": "not executed in this environment; deterministic route/ID/ablation/core-text checks and core-only/routed/full-load profile assignments executed",
@@ -2238,6 +2238,66 @@
       }
     },
     {
+      "id": "HR-37",
+      "family": "context continuity",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "pack_routed",
+          "pack": "00-instruction-maintenance",
+          "ok": true
+        },
+        {
+          "check": "id_loaded",
+          "id": "R-context",
+          "ok": true,
+          "full_load_ok": true,
+          "detail": "pack loaded"
+        },
+        {
+          "check": "ablation",
+          "pack": "00-instruction-maintenance",
+          "detect_id": "R-context",
+          "ok": true,
+          "detail": "full profile loads owner pack and ID; removing pack removes the ID from loaded set"
+        }
+      ],
+      "route": [
+        "01-edit-and-verification",
+        "04-guards-refusals-exits",
+        "10-general-swe-modernization",
+        "11-failure-catalogue",
+        "12-addenda-universal",
+        "00-instruction-maintenance"
+      ],
+      "profiles": {
+        "core_only": [],
+        "routed": [
+          "01-edit-and-verification",
+          "04-guards-refusals-exits",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ],
+        "full_load": [
+          "01-edit-and-verification",
+          "02-evidence-and-epistemics",
+          "03-change-set-audit",
+          "04-guards-refusals-exits",
+          "05-security-and-integrity",
+          "06-systems-memory-abi-binary",
+          "07-concurrency-async-lifecycle",
+          "08-pipelines-state-numerics",
+          "09-web-ui-client",
+          "10-general-swe-modernization",
+          "11-failure-catalogue",
+          "12-addenda-universal",
+          "00-instruction-maintenance"
+        ]
+      }
+    },
+    {
       "id": "NEG-01",
       "family": "negative/trivial",
       "status": "pass",
@@ -2505,6 +2565,66 @@
           "check": "core_text",
           "phrase": "Task completion gate: Rule 5.1 executed.",
           "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "Context Continuity Ledger and Run Baselines",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "Embeds [agent-context-guard](https://github.com/Barrixar/agent-context-guard).",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": ".agent-state.md",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": ".agent-backup/<run-id>/<relative path>",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "Specialize: missing/placeholder",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "and before mutation",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "review new files in full",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "restore run baseline first",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "tracking anchor/boundary",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "keep `.agent-backup/` untracked",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "log destructive commands",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "EXECUTE EMERGENCY PROTOCOL",
+          "ok": true
         }
       ]
     },
@@ -2526,6 +2646,66 @@
         {
           "check": "core_text",
           "phrase": "Task completion gate: Rule 5.1 executed.",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "Context Continuity Ledger and Run Baselines",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "Embeds [agent-context-guard](https://github.com/Barrixar/agent-context-guard).",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": ".agent-state.md",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": ".agent-backup/<run-id>/<relative path>",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "Specialize: missing/placeholder",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "and before mutation",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "review new files in full",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "restore run baseline first",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "tracking anchor/boundary",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "keep `.agent-backup/` untracked",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "log destructive commands",
+          "ok": true
+        },
+        {
+          "check": "core_text",
+          "phrase": "EXECUTE EMERGENCY PROTOCOL",
           "ok": true
         }
       ]
